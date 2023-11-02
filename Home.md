@@ -7,103 +7,47 @@
 
 
 ### Links
-* [Documentation](https://github.com/james-bern/CS345/wiki/Documentation)
-* [Help Hours Google Sheet](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing)
-* [Glow (Watch Lecture Videos)](https://williams.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx?folderID=17bc744a-891a-4298-9ef0-b051012fba23)
+* [Lab Open Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing)
 * [Gradescope (Upload Homework)](https://www.gradescope.com/courses/562860/assignments)
-* [Practice Exam](https://github.com/james-bern/CS136/wiki/Practice-Exam)
 
 ### Tentative Calendar
 
-* **Homework** is released on Monday and is due on the following **Monday, at 10 pm** in Gradescope
-* **Lectures** are Monday, Wednesday, Friday in Wachenheim 114
-    * Lecture Section 01: 9 - 9:50 am
-    * Lecture Section 02: 10 - 10:50 am
+* **Homework** is released on Tuesday and is due on the following **Tuesday, at 10 pm**
+* **Lectures** are Tuesday and Thursday in ??? from 9:55 - 11:10 am
 * **Lab** is Tuesday in Hopper 016
     * Lab Section 03: from 1 - 2:30 pm
     * Lab Section 04: from 2:30 - 4 pm 
 
 
-| Week | 👨‍🏫 Mon    | 🧙+👩‍🔬 Wed    | 👨‍🔬 Thu     | 🦉✨ Fri     | Slides | Tutorial | Homework | HW Solutions |
-| :--: |  --:   |  --:   |  --:    |  --: | :--:  | :--: |  :--: | :--: |
-|  0   |      🇺🇸|     🌞 |     🌞  | Sep 08 | [hello](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week00.pdf) | [Paging Dr. Java](https://github.com/james-bern/CS136/wiki/Tutorial-00) | [Text Adventure](https://github.com/james-bern/CS136/wiki/Homework-00) | [HW00.java](https://github.com/james-bern/CS136/wiki/Solution-00) |
-|  1   |     11 |     13 |    14 |     15 | [built-in data types, operators, flow control, & scope](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week01.pdf) | [(no tutorial)<br>Practice Exam](https://github.com/james-bern/CS136/wiki/Practice-Exam) | [FUNdaMENTALs](https://github.com/james-bern/CS136/wiki/Homework-01) | [HW01.java](https://github.com/james-bern/CS136/wiki/Solution-01) |
-|  2   |     18 |     20 |    21 |     22 | [arrays](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week02.pdf) | [Some Array Problems](https://github.com/james-bern/CS136/wiki/Tutorial-02) | [Automata](https://github.com/james-bern/CS136/wiki/Homework-02) | [HW02.java](https://github.com/james-bern/CS136/wiki/Solution-02) |
-|  3   |     25 |     27 |    28 |     29 | [functions & classes](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week03.pdf) | [`class Automaton1D`](https://github.com/james-bern/CS136/wiki/Tutorial-03) | [Twin-Stick Shooter](https://github.com/james-bern/CS136/wiki/Homework-03) | [HW03.java](https://github.com/james-bern/CS136/wiki/Solution-03) |
-|  4   | Oct 02 |     04 |    05 |  06 | [array lists](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week04.pdf) | [Array List Tutorial](https://github.com/james-bern/CS136/wiki/Tutorial-04) | [Flip Book](https://github.com/james-bern/CS136/wiki/Homework-04) | [HW04.java](https://github.com/james-bern/CS136/wiki/Solution-04) |
-|  5   |      📚|  ✏️ | ✏️ |  🏔 | [midterm review](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week05.pdf) | [(no tutorial)<br>Practice Exam](https://github.com/james-bern/CS136/wiki/Practice-Exam) | ✏️[](https://github.com/james-bern/CS136/wiki/Homework-05) | |
-|  6   |     16 |     18 |    19 |  20 | [stacks & queues](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week06.pdf) | [Stack and Queue Tutorial](https://github.com/james-bern/CS136/wiki/Tutorial-06) | [PostScript Interpreter](https://github.com/james-bern/CS136/wiki/Homework-06) | [HW06.java](https://github.com/james-bern/CS136/wiki/Solution-06) |
-|  7   |     23 |     25 |    26 |     27 | [maps](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week07.pdf) | [Hash Map Tutorial](https://github.com/james-bern/CS136/wiki/Tutorial-07) | [Text Generator](https://github.com/james-bern/CS136/wiki/Homework-07) | |
-|  8   |     30 | Nov 01 |    02 |     03 | [linked lists](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week08.pdf) | [](https://github.com/james-bern/CS136/wiki/Tutorial-08) | [Linked Lists](https://github.com/james-bern/CS136/wiki/Homework-08) | |
-|  9   |     06 |     08 |    09 |     10 | [trees & graphs](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week09.pdf) | [](https://github.com/james-bern/CS136/wiki/Tutorial-09) | [Lexicon Trie<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-09) | |
-| 10   |     13 |     15 |    16 |     17 | [search and sort](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week10.pdf) | [](https://github.com/james-bern/CS136/wiki/Tutorial-10) | [Sorting<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-10) | |
-| 11   |     20 |     🦃|      🦃|     🦃| [heap sort and/or radix sort](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week11.pdf) | 🦃[](https://github.com/james-bern/CS136/wiki/Tutorial-11) | 🦃[](https://github.com/james-bern/CS136/wiki/Homework-11) | |
-| 12   |     27 |     29 |    30 |     01 | [recursion & dynamic programing](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week12.pdf) | [Subset Sum](https://github.com/james-bern/CS136/wiki/Tutorial-12) | [Recursion<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-12) | |
-| 13   | Dec 04 |     06 |    07 |     08 | [advanced Java](https://docs.google.com/viewer?url=https://github.com/james-bern/CS136/wiki/slides/week13.pdf) | [???](https://github.com/james-bern/CS136/wiki/Tutorial-13) | [Game<br>(tentative)](https://github.com/james-bern/CS136/wiki/Homework-13) | |
-| | | | | | | [Practice Final<br>(available now!)](https://github.com/james-bern/CS136/wiki/Practice-Exam) | |
+| Week | 🧙👩‍🔬 Tue | 👨‍🏫 Thu |
+| :--: |  --:      |  --:   | 
+|  0   |           |        |
+|  1   |        11 |     13 |
 
-* 👨‍🏫 Lecture (I'll introduce the major facts for the week)
-* 🧙 Tutorial (Bring your laptop; we'll code together in groups)
-* 👨‍🔬 Lab (Work on the homework)
-* 🦉✨ Kahoot! and Advanced Topics
-* 🏔 Mountain Day?
-* ✏️ No Class; No Lab (Evening Midterm)
-* 🌞📚🦃 No Class (Holiday)
+* 👨‍🏫 lecture
+* 🧙 tutorial (bring laptop)
+* 👨‍🔬 lab (work on homework)
+* 🌞📚🦃 no class
 
 # Syllabus
 
 ## What to Expect
-* The **lectures** will cover key points and thought-provoking examples. We may even Kahoot! 🦉
-* The **homework** will involve challenging programming in Java. The TA’s and I will be there to help you along the way.
-* The **exams** will test your grasp of the homework, practice exam, and lectures.  
-
-
-* Your **final grade** will be:
-    + 50% Homework
-    + 25% Midterm
-    + 25% Final
+* Your **final grade** is 100% Homework.
+* There will a very large amount of work.
+* Students are responsible for starting projects early and delivering on time.
+* This course will be accessible to students with zero prior robotics experience.
+* Students are required to act safely in lab. This includes, but is not limited to...
+    * Cleaning up completely before leaving lab.
+    * Never going in the lab outside of regular open hours.
+    * Never using any machine you haven't been trained to use.
+    * Asking questions when unsure about how to use any machine.
 
 ## Homework
-
-* You are highly encouraged to collaborate on all homework provided you follow the spirit of the [50 ft rule](http://courses.cms.caltech.edu/cs171/materials/pdfs/50ft_policy.pdf).
-
-* You may use Google, StackOverflow, GeeksforGeeks, ChatGPT, etc. However, the 50ft rule applies. You are NOT allowed to copy and paste (or transcribe) code from any source or person (unless the code came from me 🙂👍). To make sure you're prepared for the exam, I recommend primarily relying on our official course Documentation. 
-
-* Homework is graded on these **axes**:
-    * **Correctness**: Is the output correct?
-    * **Clarity**
-        * Is indentation reasonable and consistent?
-        * Are variable names reasonable and consistent?
-        * Are especially tricky bits of code explained with comments?
-        * Is repeated code pulled out into loops or functions?   
-        * Is data that tends to be passed around together pulled out into classes?
-
 * Homework is generally graded on this **scale**:
-    * **A** (95): Homework that is complete, correct, and reasonably clear.
-    * **B** (85): Homework with some incompleteness, some incorrectness, or major clarity issues.
-    * **C** (75): Homework with major incompleteness, major incorrectness, or extreme clarity issues.
-    * **D** (65): Homework that does not compile.  
-    * **S** (A+): A-tier homework that goes above and beyond (either by completing a challenging extra credit question or by pushing the regular assignment further than anticipated)
-
-## Exams
-* The **midterm and final exams** will be in-person, on-paper exams with no notes permitted.
-    * The **final** is scheduled will be Wednesday, December 13, 9:30 am. <!--One student taking it 11th; another is taking it on the 15th-->
-    * A **practice exam** is linked on the course home page. You are encouraged to complete it as we go.
-<!--* The **midterm review session** will be Monday, October 9, from 8 - 9:30 pm (location to be announced). It will be recorded and posted to Glow immediately after.
-    * The **midterm** will be Wednesday, October 11 2023 in TCL 202*, with two slots you can choose between:
-        * from 6 - 7:30 pm
-        * from 8 - 9:30 pm
-        * **Alternate room is TBA; please arrive by 6 pm.*-->
-<!--- * You may submit **midterm corrections** for up to 50% of the missed points back.
-    * You must submit midterm corrections at least one week before the final.
-    * You must include an explanation of why the correct answer is correct, and, if appropriate, why your original answer was incorrect.
-    * You must physically hand your midterm corrections to Jim.--->
-
-## Honor Code
-* Solutions to assignments should not be posted in any public forum, including public GitHub repositories. Students taking our courses should not be looking for solutions, but tempting them by making solutions available is inappropriate. This applies not just to the semester you are taking the course, but to the future as well.
-
-## Resources
-* Java Structures and structure5: http://www.cs.williams.edu/~bailey/JavaStructures/Welcome.html
+    * **A** (95): Homework that meets all of the specification.
+    * **B** (85): Homework that meets most of the specification.
+    * **C** (75): Homework that meets some of the specification.
+    * **S** (A+): Homework that significantly exceeds the specification.
 
 ## Inclusivity
 
