@@ -19,7 +19,9 @@
     * Lab Section 04: from 2:30 - 4 pm 
 
 
-**NOTE: the first day of class is Wednesday, Jan 31.**
+```diff
+- NOTE: the first day of class is Wednesday, Jan 31.
+```
 
 | Week | 🧙👩‍🔬 Tue | 👨‍🏫 Thu |
 | :--: |  --:      |  --:   | 
@@ -44,9 +46,9 @@
 
 
 
-* 👨‍🏫 lecture
-* 🧙 tutorial (bring laptop)
-* 👨‍🔬 lab (work on homework)
+* 👨‍🏫 Lecture
+* 🧙 Tutorial (bring laptop)
+* 👨‍🔬 Lab (work on homework)
 * 🌞📚 no class
 
 # Syllabus
