@@ -19,11 +19,10 @@
 * **Lectures** are Monday, Wednesday, Friday in Wachenheim 114
     * Lecture Section 01: 9 - 9:50 am
     * Lecture Section 02: 10 - 10:50 am
-* **Labs** are in TCL 217
-    * Lab Section 03: Wednesday, from 1 - 2:30 pm
-    * Lab Section 04: Wednesday, from 2:30 - 4 pm 
-    * Lab Section 05: Thursday, from 1 - 2:30 pm
-    * Lab Section 06: Thursday, from 2:30 - 4 pm
+* **Lab** is Tuesday in Hopper 016
+    * Lab Section 03: from 1 - 2:30 pm
+    * Lab Section 04: from 2:30 - 4 pm 
+
 
 | Week | 👨‍🏫 Mon    | 🧙+👩‍🔬 Wed    | 👨‍🔬 Thu     | 🦉✨ Fri     | Slides | Tutorial | Homework | HW Solutions |
 | :--: |  --:   |  --:   |  --:    |  --: | :--:  | :--: |  :--: | :--: |
