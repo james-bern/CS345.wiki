@@ -5,6 +5,16 @@
    | |                           
 ```
 
+* This course is accessible to students with zero prior robotics experience.
+    * Grades are assigned primarily based on effort, not sophistication.
+* This course has a very large amount of work.
+    * The assignments actually cannot be done at the last minute (Lab will not be open).
+    * Assignments that demonstrate low effort will not get an A.
+* This course has mandatory attendance.
+    * If you consistently miss class, you will fail the course.
+* This course requires you to follow clearly-posted rules related to safety.
+    * If you consistently fail to follow these rules, you will be removed from the course.
+
 
 ### Links
 * [Lab Open Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing)
@@ -23,24 +33,27 @@
 - NOTE: the first day of class is Wednesday, Jan 31.
 ```
 
+Books
+*FUNdaMENTALs of Design
+
 | Week | Homework | 🧙👩‍🔬 Tue | 👨‍🏫 Thu |
-| :--: | :--:     |  --:      |  --:   | 
-|  0   |          |           |        |
-|  1   |          |    Feb  6 |      8 |
-|  2   |          |        13 |     15 |
-|  3   |          |        20 |     22 |
-|  4   |          |        27 |     29 |
-|  5   |          |    Mar  5 |      7 |
-|  6   |          |        12 |     14 |
-|  7   |          |        🌞 |     🌞 |
-|  8   |          |        🌞 |     🌞 |
-|  9   |          |         6 |      8 |
-| 10   |          |    Apr  2 |      4 |
-| 11   |          |         9 |     📚 |
-| 12   |          |        16 |     18 |
-| 13   |          |        23 |     25 |
-| 14   |          |        30 | May  2 |
-| 15   |          |         7 |      9 |
+| :--: | :--      |  --:      |  --:   | 
+|  0   |[Safety, Scheduling, Budgeting, Passion]()             |           |        |
+|  1   |[2D Cutting and Finishing (OMAX Layout)]()             |    Feb  6 |      8 |
+|  2   |                                                       |        13 |     15 |
+|  3   |[3D Printing and Inserts (SolidWorks, OpenSCAD)]()     |        20 |     22 |
+|  4   |                                                       |        27 |     29 |
+|  5   |[Motors and Soldering (Arduino)]()                     |    Mar  5 |      7 |
+|  6   |                                                       |        12 |     14 |
+|  7   |                                                       |        🌞 |     🌞 |
+|  8   |                                                       |        🌞 |     🌞 |
+|  9   |[Sensors and PCB Design (Eagle)]()                     |         6 |      8 |
+| 10   |                                                       |    Apr  2 |      4 |
+| 11   |[Final Project]()                                      |         9 |     📚 |
+| 12   |                                                       |        16 |     18 |
+| 13   |                                                       |        23 |     25 |
+| 14   |                                                       |        30 | May  2 |
+| 15   |                                                       |         7 |      9 |
 
 * 👨‍🏫 Lecture
 * 🧙 Tutorial (bring laptop)
@@ -53,7 +66,6 @@
 * Your **final grade** is 100% Homework.
 * There will a very large amount of work.
 * Students are responsible for starting projects early and delivering on time.
-* This course will be accessible to students with zero prior robotics experience.
 * Students are required to act safely in lab. This includes, but is not limited to...
     * Cleaning up completely before leaving lab.
     * Never going in the lab outside of regular open hours.
