@@ -5,6 +5,8 @@
    | |                           
 ```
 
+### ⚠️ README
+
 * This course is accessible to students with zero prior robotics experience.
     * Grades are assigned primarily based on effort, not sophistication.
 * This course has a very large amount of work.
