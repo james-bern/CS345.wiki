@@ -9,7 +9,7 @@
 
 * This course is accessible to students with zero prior robotics experience.
     * Grades are assigned primarily based on completion and effort.
-* This course has a very large amount of (often non-typing) work.
+* This course has a very large amount of work. You will work "with your hands."
     * The assignments actually cannot be done at the last minute (Lab will not be open).
     * Unfinished/low-effort assignments will not get an A.
 * This course has mandatory attendance.
