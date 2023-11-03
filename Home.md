@@ -8,14 +8,15 @@
 ### ⚠️ README
 
 * This course is accessible to students with zero prior robotics experience.
-    * Grades are assigned primarily based on effort, not sophistication.
-* This course has a very large amount of work.
+    * Grades are assigned primarily based on completion and effort.
+* This course has a very large amount of (often non-typing) work.
     * The assignments actually cannot be done at the last minute (Lab will not be open).
-    * Assignments that demonstrate low effort will not get an A.
+    * Unfinished/low-effort assignments will not get an A.
 * This course has mandatory attendance.
-    * If you consistently miss class, you will fail the course.
+    * If you consistently miss class, you will be failed.
 * This course requires you to follow clearly-posted rules related to safety.
-    * If you consistently fail to follow these rules, you will be removed from the course.
+    * You must ask questions if unsure about these rules.
+    * If you consistently fail to follow the rules, you will be disallowed from entering the Lab.
 
 
 ### Links
