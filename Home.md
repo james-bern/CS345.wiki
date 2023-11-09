@@ -42,7 +42,7 @@ Books
 | Week | Homework | 🧙👩‍🔬 Tue | 👨‍🏫 Thu |
 | :--: | :--      |  --:      |  --:   | 
 |  0   |[Safety, Scheduling, Budgeting, Passion]()                           |           |        |
-|  1   |[2D Cutting and Finishing (Callipers; OMAX Layout)]()                |    Feb  6 |      8 |
+|  1   |[2D Cutting and Finishing (Callipers; OMAX Layout)](Homework-01)     |    Feb  6 |      8 |
 |  2   |[Project 0]()                                                        |        13 |     15 |
 |  3   |[3D Printing and Inserts (Screwdrivers; SolidWorks, OpenSCAD)]()     |        20 |     22 |
 |  4   |[Project 1]()                                                        |        27 |     29 |
