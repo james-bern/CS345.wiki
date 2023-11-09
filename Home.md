@@ -4,21 +4,20 @@
  o-[_]-o
    | |                           
 ```
-
+<!--
 ### ⚠️ README
 
-* This course is accessible to students with zero prior robotics experience.
-    * Grades are assigned primarily based on completion and effort.
+* My goal is for this course to be accessible to students with zero prior robotics experience.
 * This course has a very large amount of work.
-    * You will work "with your hands."
-    * You literally cannot do the assignments the night before (Lab will not be open).
+    * We will work "with our hands."
+    * We cannot do the assignments the night before (Lab will not be open).
     * Unfinished/low-effort assignments will not get an A.
 * This course has mandatory attendance.
     * If you consistently miss class, you will be failed.
 * This course requires you to follow clearly-posted rules related to safety.
     * You must ask questions if unsure about these rules.
     * If you consistently fail to follow the rules, you will be disallowed from entering the Lab.
-
+-->
 
 ### Links
 * [Lab Open Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing)
