@@ -4,6 +4,8 @@
  o-[_]-o
    | |                           
 ```
+[Jim Bern](https://github.com/james-bern/website/wiki) Winter 2023-24
+
 <!--
 ### ⚠️ README
 
