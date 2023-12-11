@@ -80,7 +80,7 @@ Books
 ## Homework
 * Homework is generally graded on this **scale**:
     * **A+** (100): Significantly exceeds the specification.
-    * **A ** (95): Meets all of the specification.
+    * **A&nbsp;** (95): Meets all of the specification.
     * **A-** (90): Meets most of the specification.
     * **B+** (85): Meets some of the specification.
     * **C-** (70)
