@@ -77,14 +77,6 @@ Books
     * Never using any machine you haven't been trained to use.
     * Asking questions when unsure about how to use any machine.
 
-## Homework
-* Homework is generally graded on this **scale**:
-    * **A+** (100): Significantly exceeds the specification.
-    * **A&nbsp;** (95): Meets all of the specification.
-    * **A-** (90): Meets most of the specification.
-    * **B+** (85): Meets some of the specification.
-    * **C-** (70)
-
 ## Inclusivity
 
 * Williams College values an inclusive environment, and so do I. In this class, we welcome anyone regardless of age, background, beliefs, ethnicity, gender, gender identity, gender expression, national origin, religious affiliation, sexual orientation, and other visible and non visible categories. I am available to address any questions or concerns in person or over email.
