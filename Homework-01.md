@@ -1,3 +1,9 @@
+
+![image](https://github.com/james-bern/CS345/assets/5091875/25515ad1-849d-4079-965e-3079ba3b75a4)
+
+
+
+
 2d cutting
 ----------
 
