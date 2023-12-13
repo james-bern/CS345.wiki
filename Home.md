@@ -24,6 +24,7 @@
 ### Links
 * [Lab Open Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing)
 * [Gradescope (Upload Homework)](https://www.gradescope.com/courses/562860/assignments)
+* Lecture Videos
 
 ### Tentative Calendar
 
@@ -43,7 +44,7 @@ Books
 
 | Week | Homework | 🧙👩‍🔬 Tue | 👨‍🏫 Thu |
 | :--: | :--      |  --:      |  --:   | 
-|  0   |[Safety, Scheduling, Budgeting, Passion]()                           |           |        |
+|  0   |[Safety, Scheduling, Budgeting, Passion](Homework-00)                |           |        |
 |  1   |[2D Cutting and Finishing (Callipers; OMAX Layout)](Homework-01)     |    Feb  6 |      8 |
 |  2   |[Project 0]()                                                        |        13 |     15 |
 |  3   |[3D Printing and Inserts (Screwdrivers; SolidWorks, OpenSCAD)]()     |        20 |     22 |
