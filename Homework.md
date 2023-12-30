@@ -5,8 +5,7 @@
 * minimal; do NOT give the whole story (this stuff is BROAD and DEEP)
 
 # part 1: mechanical
-
-# from material to machine
+## from material to machine
 * **material** is metal or plastic
 * **manufacturing** (**fabrication**) means turning raw material into a **part**
 * a **machine** is made from parts
@@ -14,8 +13,11 @@
 * **additive manufacturing** means adding material (glue gun, laying bricks, 3D-printer)]
 * **subtractive manufacturing** (**machining**) means removing (**cutting**) material (scissors, mill, lathe, water jet)
 * **assembly** means putting different parts together (into a **machine**)
+### parse a DXF
+* do NOT try to parse the entirety of the [DXF spec](http://www.relief.hu/h_dxf12.html); just parse [one of these](https://people.math.sc.edu/Burkardt/data/dxf/dxf.html) (thank you John Burkardt)
+### 
 
-# the power of digital manufacturing (from geometry to part)
+## the power of digital manufacturing (from geometry to part)
 * **geometry** is the shape of a part
 * **modeling** means creating geometry on the computer
 * **DXF** is a file format for 2D geometry
