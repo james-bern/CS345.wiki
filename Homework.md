@@ -1,5 +1,5 @@
 # part 0: about the course
-* this course will be a silly amount of work
+* this course will be a silly amount of work (and fun!)
 * the work is designed to be uncomfortable and rewarding
     * 
 * minimal; do NOT give the whole story (this stuff is BROAD and DEEP)
