@@ -1,0 +1,33 @@
+# part 0: about the course
+* this course will be a silly amount of work
+* the work is designed to be uncomfortable and rewarding
+    * 
+* minimal; do NOT give the whole story (this stuff is BROAD and DEEP)
+
+# part 1: mechanical
+
+# from material to machine
+* **material** is metal or plastic
+* **manufacturing** (**fabrication**) means turning raw material into a **part**
+* a **machine** is made from parts
+* a **machine tool** (3D-printer, water jet, mill, lathe, drill press, broach, brake) is a machine for making other parts and machines
+* **additive manufacturing** means adding material (glue gun, laying bricks, 3D-printer)]
+* **subtractive manufacturing** (**machining**) means removing (**cutting**) material (scissors, mill, lathe, water jet)
+* **assembly** means putting different parts together (into a **machine**)
+
+# the power of digital manufacturing (from geometry to part)
+* **geometry** is the shape of a part
+* **modeling** means creating geometry on the computer
+* **DXF** is a file format for 2D geometry
+* **STL** is a file format for 3D geometry
+* **CNC (computer numerical control)** is a class of machine tools that are controlled by a computer
+* **G-code** is a programming language for CNC machines
+    * G-code is typically produced (semi-)automatically from geometry
+* ✨ if we can model it, we can build it
+
+3 TODO: designs, solidworks, layout, slicer, * **CAD (computer-aided design)** is the use of compute
+
+
+# 2D
+
+# 3D
