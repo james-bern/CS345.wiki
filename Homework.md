@@ -15,9 +15,9 @@
 * **subtractive manufacturing** (**machining**) means removing (**cutting**) material (scissors, mill, lathe, water jet)
 * **assembly** means putting different parts together (into a **machine**)
 
-### homework: parse a DXF
+### homework: load a DXF
 * do NOT try to parse the entirety of the [DXF spec](http://www.relief.hu/h_dxf12.html); just parse [one of these](https://people.math.sc.edu/Burkardt/data/dxf/dxf.html) (thank you John Burkardt)
-### 
+### homework: load and save an STL https://ozeki.hu/p_1116-sample-stl-files-you-can-use-for-testing.html
 
 ## the power of digital manufacturing (from geometry to part)
 * **geometry** is the shape of a part
