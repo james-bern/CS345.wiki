@@ -1,4 +1,5 @@
 # part 0: about the course
+
 * emphasis
     * more "how"; less "why"
         * very little theory
@@ -13,7 +14,7 @@
     * fundamentals
         * projects will have only minimal starter code
         * projects may not always be "flashy" (our robots will have fewer features than most LEGO robots)
-
+---
 * learning goal
     * how to write straight-forward, relatively-fast, flexible ("boring") code
         * arrays are the one true data structure
@@ -33,9 +34,7 @@
     * how to make a circuit board
         * bread-boarding
     * how to make a robot
-
-
-
+---
 * how to succeed in the course
     * be willing to draw
     * be willing to do repetitive ("boring") work
@@ -47,9 +46,6 @@
         * we will use pointers
     * expect to spend 10-15+ hours per week on homework
     * start homework early if you intend to finish it 🙂👍
-
-* slides
-* minimal; do NOT give the whole story (this stuff is BROAD and DEEP)
 
 # topic: mechanical
 
