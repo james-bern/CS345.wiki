@@ -70,13 +70,21 @@ Books
 
 ## What to Expect
 * Your **final grade** is 100% Homework.
-* There will a very large amount of work.
-* Students are responsible for starting projects early and delivering on time.
-* Students are required to act safely in lab. This includes, but is not limited to...
-    * Cleaning up completely before leaving lab.
-    * Never going in the lab outside of regular open hours.
-    * Never using any machine you haven't been trained to use.
-    * Asking questions when unsure about how to use any machine.
+    * Homework will typically have three levels. They are intended to be completed in order. (If the A- level was fun, try the A. If the A was fun, try the A+.)
+        * A-  (90): Easier project; more guided.
+        * A   (95): Harder project that builds off the A-.
+        * A+ (100): Open-ended mildly-terrifying project.
+        * NOTE: An unsuccessful attempt at the A- will score between 0-80 points depending on how far you got.
+            * If you fix it after the due date, you can score up to an 80.
+    * Style
+        * Straight-forward code/engineering that "gets the job done" will score the full points for its level.
+        * Code/engineering that "works" but is horrifying will lose 5-10 points.
+            * If you fix it, you can have all the points back.
+
+
+
+* Late work will not be accepted.
+* Students are required to be safe and tidy in lab. This includes asking questions whenever uncertain and cleaning up before you leave. Repeated failure to do so is grounds for failure. 
 
 ## Inclusivity
 
