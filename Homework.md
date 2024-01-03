@@ -1,15 +1,50 @@
 # part 0: about the course
-* hw
-    * have zero or more prior experience with digital fab or robotics
+* emphasis
+    * more "how" less "why"
+        * very little theory
+        * lots of hands-on work
+        * the "why" is also important!--it's just not where this particular course is focusing
+    * things you can keep using after the course
+        * the printing & cutting services we'll use are cheap and accessible
+        * a great 3D-printer is ~$500 (NOT $50,000)
+        * most software we will use is free (besides, unfortunately, SolidWorks; but OnShape is pretty accessible)
+    * fundamentals
+        * projects will have only minimal starter code
+        * projects may not always be "flashy" (our robots will have fewer features than most LEGO robots)
+
+* learning goal
+    * how to write straight-forward, relatively-fast, flexible ("boring") code
+        * arrays are the one true data structure
+        * "plain old data" structs (no constructors, no inheritance)
+        * for loops (using an index; using a pointer)
+        * "staight shot through `main`" (helper functions better actually help us with something)
+    * how to create straight-forward, functional ("boring") geometry (2D and 3D)
+        * in code (exporting DXF; importing & exporting STL)
+        * using CAD software (LAYOUT, SolidWorks)
+        * programmatically (OpenSCAD)
+    * how to fabricate geometry
+        * 3D-printer (by self; via online service)
+        * water jet / lasercutter (by self; via online service)
+    * how to make a machine
+        * adding threads (tapping, press-fit nut, T-slot nut)
+        * bearings
+    * how to make a circuit board
+        * bread-boarding
+    * how to make a robot
+
+
+
+* how to succeed in the course
     * be willing to draw
     * be willing to do repetitive ("boring") work
-    * be willing to ask questions (not asking questions can be literally dangerous; please ask questions)
+    * be willing to ask questions (not asking questions about machines when uncertain is physically dangerous; you must ask questions in you're unsure what you're doing)
+    * have zero or more prior experience with digital fab or robotics
     * know C or be willing to learn it quickly
         * we will call `malloc`/`calloc`, `memcpy`, `fopen`, `printf`/`sprintf`/`fprintf` like they're our best friends
         * we will make `struct`'s; lots of boring `struct`'s
         * we will use pointers
-    * expect to spend 10-15 hours per week on homework
-    * start homework early if you intend to finish it :)
+    * expect to spend 10-15+ hours per week on homework
+    * start homework early if you intend to finish it 🙂👍
 
 * slides
 * minimal; do NOT give the whole story (this stuff is BROAD and DEEP)
