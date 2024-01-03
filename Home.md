@@ -78,7 +78,7 @@ Books
             * If you fix it after the due date, you can score up to an 80.
     * Style
         * Straight-forward code/engineering that "gets the job done" will score the full points for its level.
-        * Code/engineering that "works" but is horrifying will lose 5-10 points.
+        * Code/engineering that "works" but is horrifying will lose 1-20 points.
             * If you fix it, you can have all the points back.
 
 
