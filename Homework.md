@@ -1,9 +1,11 @@
 # part 0: about the course
 * emphasis
-    * more "how" less "why"
+    * more "how"; less "why"
         * very little theory
         * lots of hands-on work
-        * the "why" is also important!--it's just not where this particular course is focusing
+        * the "why" is also cool!--it's just not going to be our focus
+    * more digital fabrication; less robotics
+        * robotics is also cool!--it's just not going to be our focus
     * things you can keep using after the course
         * the printing & cutting services we'll use are cheap and accessible
         * a great 3D-printer is ~$500 (NOT $50,000)
