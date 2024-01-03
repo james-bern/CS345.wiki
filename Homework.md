@@ -20,7 +20,13 @@
     * tuesday lecture will be live math-ing/coding/CADing and is mandatory
     * thursday lecture will be fun (ethics, current events, a paper, guest lecture, etc.) and is optional
 ---
-* learning goal
+* lab
+    * lab is time for you to...
+        * learn specific tools/techniques (3D-printing, soldering) in a supervised setting
+        * work on the homework
+    * you are expected to have read and started the homework before lab
+---
+* learning goals
     * how to write straight-forward, relatively-fast, flexible ("boring") code
         * arrays are the one true data structure
         * "plain old data" structs (no constructors, no inheritance)
