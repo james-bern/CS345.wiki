@@ -7,13 +7,18 @@
         * the "why" is also cool!--it's just not going to be our focus
     * more digital fabrication; less robotics
         * robotics is also cool!--it's just not going to be our focus
-    * things you can keep using after the course
+    * tools and techniques you can keep using after the course
         * the printing & cutting services we'll use are cheap and accessible
         * a great 3D-printer is ~$500 (NOT $50,000)
         * most software we will use is free (besides, unfortunately, SolidWorks; but OnShape is pretty accessible)
+        * code has very few dependencies
     * fundamentals
         * projects will have only minimal starter code
         * projects may not always be "flashy" (our robots will have fewer features than most LEGO robots)
+---
+* lectures
+    * tuesday lecture will be live math-ing/coding/CADing and is mandatory
+    * thursday lecture will be fun (ethics, current events, a paper, guest lecture, etc.) and is optional
 ---
 * learning goal
     * how to write straight-forward, relatively-fast, flexible ("boring") code
