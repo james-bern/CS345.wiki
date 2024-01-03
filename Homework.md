@@ -1,7 +1,16 @@
 # part 0: about the course
-* this course will be a silly amount of work (and fun!)
-* the work is designed to be uncomfortable and rewarding
-    * 
+* hw
+* have zero or more prior experience with digital fab or robotics
+* be willing to draw
+* be willing to do repetitive ("boring") work
+* know C or be willing to learn it quickly
+    * we will call `malloc`/`calloc`, `memcpy`, `fopen`, `printf`/`sprintf`/`fprintf` like their our best friends
+    * we will make `struct`'s; lots of boring `struct`'s
+    * we will use pointers
+* expect to spend 10-15 hours per week on homework
+* start homework early if you intend to finish it :)
+
+* slides
 * minimal; do NOT give the whole story (this stuff is BROAD and DEEP)
 
 # topic: mechanical
