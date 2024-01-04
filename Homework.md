@@ -38,7 +38,7 @@
         * "staight shot through `main`" (helper functions better actually help us with something)
     * how to create straight-forward, functional ("boring") geometry (2D and 3D)
         * in code (exporting DXF; importing & exporting STL)
-        * using CAD software (LAYOUT, SolidWorks)
+        * using CAD software (LAYOUT, SolidWorks, ZBrush??)
         * programmatically (Manifold / OpenSCAD)
     * how to fabricate geometry
         * 3D-printer (by self; via online service)
