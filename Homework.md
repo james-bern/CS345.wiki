@@ -56,8 +56,8 @@
     * be willing to ask questions (not asking questions about machines when uncertain is physically dangerous; you must ask questions in you're unsure what you're doing)
     * have zero or more prior experience with digital fab or robotics
     * know C or be willing to learn it quickly
-        * we will call `malloc`/`calloc`, `memcpy`, `fopen`, `printf`/`sprintf`/`fprintf` like they're our best friends
-        * we will make `struct`'s; lots of boring `struct`'s
+        * we will call `malloc`/`calloc`, `memcpy`, `fopen`&`fclose`, `printf`/`sprintf`/`fprintf` like they're our best friends
+        * we will make `struct`'s; lots and lots of boring `struct`'s (`STL stl = {};`)
         * we will use pointers
     * expect to spend 10-15+ hours per week on homework
     * start homework early if you intend to finish it 🙂👍
