@@ -44,18 +44,18 @@ Books
 
 | Week | Homework | 🧙👩‍🔬 Tue | 👨‍🏫 Thu |
 | :--: | :--      |  --:      |  --:   | 
-|  0   |[Safety, Scheduling, Budgeting, Passion](Homework-00)                |           |        |
-|  1   |[2D Cutting and Finishing (Callipers; OMAX Layout)](Homework-01)     |    Feb  6 |      8 |
-|  2   |[Project 0]()                                                        |        13 |     15 |
-|  3   |[3D Printing and Inserts (Screwdrivers; SolidWorks, OpenSCAD)]()     |        20 |     22 |
-|  4   |[Project 1]()                                                        |        27 |     29 |
-|  5   |[Motors and Soldering (Arduino)]()                                   |    Mar  5 |      7 |
-|  6   |[Project 2]()                                                        |        12 |     14 |
+|  0   |            |           |        |
+|  1   |      |    Feb  6 |      8 |
+|  2   |                                                       |        13 |     15 |
+|  3   |      |        20 |     22 |
+|  4   |                                                       |        27 |     29 |
+|  5   |                                    |    Mar  5 |      7 |
+|  6   |                                                      |        12 |     14 |
 |  7   |                                                                     |        🌞 |     🌞 |
 |  8   |                                                                     |        🌞 |     🌞 |
-|  9   |[Sensors and PCB Design (Eagle)]()                                   |         6 |      8 |
-| 10   |[Project 3]()                                                        |    Apr  2 |      4 |
-| 11   |[Final Project]()                                                    |         9 |     📚 |
+|  9   |                                   |         6 |      8 |
+| 10   |                                                        |    Apr  2 |      4 |
+| 11   |                                                     |         9 |     📚 |
 | 12   |                                                                     |        16 |     18 |
 | 13   |                                                                     |        23 |     25 |
 | 14   |                                                                     |        30 | May  2 |
