@@ -9,7 +9,7 @@
         * robotics is also cool!--it's just not going to be our focus
     * tools and techniques you can keep using after the course
         * the printing & cutting services we'll use are cheap and accessible
-        * a great 3D-printer is ~$500 (NOT $50,000)
+        * a great 3D-printer (BambuLab A1) is under $500 (NOT $50,000)
         * most software we will use is free (besides, unfortunately, SolidWorks; but OnShape is pretty accessible)
         * code has very few dependencies
     * fundamentals
