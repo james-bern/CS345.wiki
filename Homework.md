@@ -3,7 +3,7 @@
 * emphasis
     * more "how"; less "why"
         * very little theory
-        * lots of hands-on work
+        * lots of hands-on ("hobbyist") work
         * the "why" is also cool!--it's just not going to be our focus
     * more digital fabrication; less robotics
         * robotics is also cool!--it's just not going to be our focus
