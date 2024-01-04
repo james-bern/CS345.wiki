@@ -16,6 +16,10 @@
         * projects will have only minimal starter code
         * projects may not always be "flashy" (our robots will have fewer features than most LEGO robots)
 ---
+* homework
+    * homework will primarily involve making stuff
+    * you may also need to do reading and write summaries
+---
 * lectures
     * tuesday lecture will be live math-ing/coding/CADing and is mandatory
     * thursday lecture will be fun (ethics, current events, a paper, guest lecture, etc.) and is optional
