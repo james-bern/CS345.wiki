@@ -58,7 +58,7 @@
     * know C or be willing to learn it quickly
         * we will call `malloc`/`calloc`, `memcpy`, `fopen`&`fclose`, `printf`/`sprintf`/`fprintf` like they're our best friends
         * we will make `struct`'s; lots and lots of boring `struct`'s (`STL stl = {};`)
-        * we will use pointers
+        * we will use pointers (`&array[i]`/`array + i`, ...)
     * expect to spend 10-15+ hours per week on homework
     * start homework early if you intend to finish it 🙂👍
 
