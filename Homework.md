@@ -39,7 +39,7 @@
     * how to create straight-forward, functional ("boring") geometry (2D and 3D)
         * in code (exporting DXF; importing & exporting STL)
         * using CAD software (LAYOUT, SolidWorks)
-        * programmatically (OpenSCAD)
+        * programmatically (Manifold / OpenSCAD)
     * how to fabricate geometry
         * 3D-printer (by self; via online service)
         * water jet / lasercutter (by self; via online service)
