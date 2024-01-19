@@ -97,5 +97,8 @@
 # Electronics
 - KiCad
     - mashing escape can be helpful to deselect things
+    - SMT is surface-mount; THT is through-hole
+    - have to double-click to assign footprint
+    - Inspect -> Measure Tool
 - LED circuit through-hole PCB
 - LED circuit surface-mount PCB
