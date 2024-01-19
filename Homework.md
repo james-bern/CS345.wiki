@@ -100,5 +100,9 @@
     - SMT is surface-mount; THT is through-hole
     - have to double-click to assign footprint
     - Inspect -> Measure Tool
+- Soldering
+    - use right gauge of wire for stripping or else the wire will break when you use it
+    - be very fast (and not too hot) when soldering to the switch or you will 100% melt it
+    - WASH YOUR HANDS after soldering (do NOT touch your mouth)
 - LED circuit through-hole PCB
 - LED circuit surface-mount PCB
