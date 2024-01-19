@@ -95,5 +95,7 @@
 # 3D
 
 # Electronics
+- KiCad
+    - mashing escape can be helpful to deselect things
 - LED circuit through-hole PCB
 - LED circuit surface-mount PCB
