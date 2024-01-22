@@ -94,7 +94,13 @@
 
 # 3D
 
-# Electronics
+# 
+
+# Cheat Sheet
+- Layout
+    - a reasonable through-hole for an M3 screw is 3.4mm
+    - a reasonable wall thickness for PLA is 2.0mm
+    - don't forget to Clean your sketch at the end! (removes duplicate lines, etc.)
 - KiCad
     - mashing escape can be helpful to deselect things
     - SMT is surface-mount; THT is through-hole
