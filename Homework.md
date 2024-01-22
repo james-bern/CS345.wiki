@@ -51,7 +51,7 @@
     * how to make a robot
 ---
 * how to succeed in the course
-    * be willing to draw
+    * be willing to draw (and bring paper and pencil!)
     * be willing to do repetitive ("boring") work
     * be willing to ask questions (not asking questions about machines when uncertain is physically dangerous; you must ask questions in you're unsure what you're doing)
     * have zero or more prior experience with digital fab or robotics
