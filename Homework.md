@@ -99,6 +99,7 @@
 # Cheat Sheet
 - Layout
     - a reasonable through-hole for an M3 screw is 3.4mm
+    - a reasonable through-hole for the head of a socket cap M3 screw is 6mm
     - a reasonable wall thickness for PLA is 2.0mm
     - don't forget to Clean your sketch at the end! (removes duplicate lines, etc.)
 - KiCad
