@@ -101,6 +101,9 @@
     - have to double-click to assign footprint
     - Inspect -> Measure Tool
     - `Insert` on Mac is `Fn` + `Enter`
+    - double-click to finish drawing a line
+    - the cross section of the switch pins is a rectangle (pythagorean theorem let's goooo)
+    - F is front; B is back
 - Soldering
     - use right gauge of wire for stripping or else the wire will break when you use it
     - be very fast (and not too hot) when soldering to the switch or you will 100% melt it
