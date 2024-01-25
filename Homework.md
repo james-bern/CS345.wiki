@@ -100,6 +100,7 @@
 - Bambu Studio
     - don't forget to `Enable support`
 - Layout
+    - a reasonable hole for tapping an M3 screw is 2.5mm
     - a reasonable through-hole for an M3 screw is 3.4mm
     - a reasonable through-hole for the head of a socket cap M3 screw is 6mm
     - a reasonable wall thickness for PLA is 2.0mm
