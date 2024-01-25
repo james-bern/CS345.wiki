@@ -99,7 +99,6 @@
 # Cheat Sheet
 - Bambu Studio
     - if you have overhangs, don't forget to `Enable support`
-    - if you're planning to tap threads into plastic (for shame) make sure you're using 100% infill 
 - Layout
     - a reasonable hole for tapping an M3 screw is 2.5mm
     - a reasonable through-hole for an M3 screw is 3.4mm
