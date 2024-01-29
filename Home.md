@@ -39,12 +39,10 @@
 - NOTE: the first day of class is Wednesday, Jan 31.
 ```
 
-Books
-*FUNdaMENTALs of Design
 
-| Week | Homework | 🧙👩‍🔬 Tue | 👨‍🏫 Thu |
+| week | homework | 🧙👩‍🔬 tue | 👨‍🏫 thu |
 | :--: | :--      |  --:      |  --:   | 
-|  0   | [HW00](HW00)           |           |        |
+|  0   | [hw00](hw00)           |           |        |
 |  1   |      |    Feb  6 |      8 |
 |  2   |                                                       |        13 |     15 |
 |  3   |      |        20 |     22 |
@@ -82,9 +80,9 @@ Books
             * If you fix it, you can have all the points back.
 
 
+## Books
+*FUNdaMENTALs of Design
 
-* Late work will not be accepted.
-* Students are required to be safe and tidy in lab. This includes asking questions whenever uncertain and cleaning up before you leave. Repeated failure to do so is grounds for failure. 
 
 ## Inclusivity
 
