@@ -81,7 +81,7 @@
 
 
 ## Books
-*FUNdaMENTALs of Design
+* FUNdaMENTALs of Design
 
 
 ## Inclusivity
