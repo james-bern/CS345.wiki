@@ -29,7 +29,7 @@
 ### Tentative Calendar
 
 * **Homework** is released on Tuesday and is due on the following **Tuesday, at 10 pm**
-* **Lectures** are Tuesday and Thursday in ??? from 9:55 - 11:10 am
+* **Lectures** are Tuesday and Thursday in TCL 206 from 9:55 - 11:10 am
 * **Lab** is Tuesday in Hopper 016
     * Lab Section 03: from 1 - 2:30 pm
     * Lab Section 04: from 2:30 - 4 pm 
