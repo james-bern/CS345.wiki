@@ -40,9 +40,9 @@
 ```
 
 
-| week | homework | 🧙👩‍🔬 tue | 👨‍🏫 thu |
+| Week | Homework | 🧙👩‍🔬 tue | 👨‍🏫 thu |
 | :--: | :--      |  --:      |  --:   | 
-|  0   | [hw00](hw00)           |           |        |
+|  0   | [Homework 00](Homework 00)           |           |        |
 |  1   |      |    Feb  6 |      8 |
 |  2   |                                                       |        13 |     15 |
 |  3   |      |        20 |     22 |
