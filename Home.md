@@ -42,7 +42,7 @@
 
 | Week | Homework | 🧙👩‍🔬 tue | 👨‍🏫 thu |
 | :--: | :--      |  --:      |  --:   | 
-|  0   | [DXF and STL](hw00)           |           |        |
+|  0   | [DXF and STL](HW00)           |           |        |
 |  1   |      |    Feb  6 |      8 |
 |  2   |                                                       |        13 |     15 |
 |  3   |      |        20 |     22 |
