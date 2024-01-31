@@ -7,7 +7,7 @@
 [Jim Bern](https://github.com/james-bern/website/wiki) Winter 2023-24 @ Williams College
 
 ### Links
-* <!-- [Lab Open Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) -->
+<!-- * [Lab Open Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) -->
 * (Coming Soon) Lecture Videos
 
 ### Tentative Calendar
