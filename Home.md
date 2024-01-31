@@ -81,7 +81,7 @@
 
 
 ## Books
-* FUNdaMENTALs of Design
+* [FUNdaMENTALs of Design](https://pergatory.mit.edu/resources/fundamentals.html)
 
 
 ## Inclusivity
