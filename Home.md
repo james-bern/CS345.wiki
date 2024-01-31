@@ -23,7 +23,6 @@
 
 ### Links
 * [Lab Open Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing)
-* [Gradescope (Upload Homework)](https://www.gradescope.com/courses/562860/assignments)
 * Lecture Videos
 
 ### Tentative Calendar
