@@ -18,35 +18,37 @@
     * Lab Section 03 is from 1 - 2:30 pm.
     * Lab Section 04 is from 2:30 - 4 pm.
 
-
-```diff
-- NOTE: the first day of class is Wednesday, Jan 31.
-```
-
-
-| Week | Homework | 🧙👩‍🔬 tue | 👨‍🏫 thu |
-| :--: | :--      |  --:      |  --:   | 
-|  0   | [DXF and STL](HW00)           |           |        |
-|  1   |      |    Feb  6 |      8 |
-|  2   |                                                       |        13 |     15 |
-|  3   |      |        20 |     22 |
-|  4   |                                                       |        27 |     29 |
-|  5   |                                    |    Mar  5 |      7 |
-|  6   |                                                      |        12 |     14 |
-|  7   |                                                                     |        🌞 |     🌞 |
-|  8   |                                                                     |        🌞 |     🌞 |
-|  9   |                                   |         6 |      8 |
-| 10   |                                                        |    Apr  2 |      4 |
-| 11   |                                                     |         9 |     📚 |
-| 12   |                                                                     |        16 |     18 |
-| 13   |                                                                     |        23 |     25 |
-| 14   |                                                                     |        30 | May  2 |
-| 15   |                                                                     |         7 |      9 |
+<!-- |  4   | [arbor press, deburring tool, reamer, bearings, shafts/shoulder bolts (fidget spinner, Pantograph)                               ](HW04) |        27        |     29         | -->
+| Week | Homework                                                                                                                                 | 🧙👩‍🔬 tue | 👨‍🏫 thu |
+| :--: | :--                                                                                                                                      |  --:             |  --:           | 
+|      | MECHANICAL                                                                                                                               |                  |                |
+|  0   | [DXF filetype, STL filetype, (Pac-Man screesnshot, pyramid/house screenshot)                                                     ](HW00) |                  |                |
+|  1   | [callipers, dimensioned drawings, LAYOUT, OpenSCAD, Conversation, basic 3D-printing (pyramid/house, plastic puzzle pieces, names)](HW01) |    Feb  6        |      8         |
+|  2   | [screwdriver, pliers, screws, nuts, 3D-printing with supports and assembly (closed boxes, castor, Lithophane)                    ](HW02) |        13        |     15         |
+|  3   | [sandpaper, file, tap, standoffs, basic/advanced waterjet, tapping (open boxes, metal puzzle pieces)                             ](HW03) |        20        |     22         |
+|  4   | [Solidworks (sketches--dimensions, relations, assembly--relations) (hybrid box, Servo Car w castor)                              ](HW04) |        27        |     29         |
+|  5   | [???                                                                                                                             ](HW05) |    Mar  5        |      7         |
+|  6   | [breadboard, protoboard, through-hole soldering, basic KiCad (LED circuit, LED circuit, order boards!)                           ](HW06) |        12        |     14         |
+|  7   |                                                                                                                                          |        🌞        |     🌞         |
+|  8   |                                                                                                                                          |        🌞        |     🌞         |
+|  9   | [surface-mount soldering, LAYOUT->KiCAD, Arduino (LED-circuit, light-up lithophane)                                              ](HW09) |         6        |      8         |
+| 10   | [breadboard, protoboard, through-hole soldering, basic KiCad (LED circuit, LED circuit)                                          ](HW10) |    Apr  2        |      4         |
+| 11   | [                                                                                                                                ](HW11) |         9        |     📚         |
+| 12   | [Project Proposal                                                                                                                ](HW12) |        16        |     18         |
+| 13   | [Final Project                                                                                                                   ](HW13) |        23        |     25         |
+| 14   | [                                                                                                                                ](HW14) |        30        | May  2         |
+| 15   | [                                                                                                                                ](HW15) |         7        |    👻9         |
 
 * 👨‍🏫 Lecture
 * 🧙 Tutorial (bring laptop)
 * 👨‍🔬 Lab (work on homework)
+* 👻 final project demo
+* 🖼️ class is at WCMA
 * 🌞📚 no class
+
+```diff
+- NOTE: the first day of class was Wednesday, Jan 31.
+```
 
 # Syllabus
 

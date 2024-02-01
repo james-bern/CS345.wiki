@@ -1,0 +1,77 @@
+```
+    v
+ [ . . ] ~ robots!
+ o-[_]-o
+   | |                           
+```
+[Jim Bern](https://github.com/james-bern/website/wiki) Winter 2023-24 @ Williams College
+
+### Links
+<!-- * [Lab Open Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) -->
+* (Coming Soon) Lecture Videos
+
+### Tentative Calendar
+
+* **Homework** is released on Tuesday and is due on the following **Tuesday, in-person, at the beginning of lecture.**
+* **Lectures** are Tuesday and Thursday in TCL 206 from 9:55 - 11:10 am.
+* **Lab** is Tuesday in Hopper 016.
+    * Lab Section 03 is from 1 - 2:30 pm.
+    * Lab Section 04 is from 2:30 - 4 pm.
+
+
+```diff
+- NOTE: the first day of class is Wednesday, Jan 31.
+```
+
+
+| Week | Homework                                                                                  | 🧙👩‍🔬 tue | 👨‍🏫 thu |
+| :--: | :--                                                                                       |  --:             |  --:           | 
+|  0   | [DXF, STL (Pac-Man drawings, house screenshot)                                           ](HW00) |                  |                |
+|  1   | [callipers, dimensioned drawings, LAYOUT, basic 3D-printing (house, puzzle pieces, names)](HW01) |    Feb  6        |      8         |
+|  2   | [screws, nuts, 3D-printing with supports, basic, waterjet, tapping (boxes)               ](HW02) |        13        |     15         |
+|  3   | [basic, waterjet, tapping (boxes)                                                        ](HW03) |        20        |     22         |
+|  4   | [Solidworks (sketches, dimensions, relations,                                            ](HW04) |        27        |     29         |
+|  5   | [basic, waterjet, tapping (boxes)                                                             ](HW05) |    Mar  5        |      7         |
+|  6   |                                                                                           |        12        |     14         |
+|  7   |                                                                                           |        🌞        |     🌞         |
+|  8   |                                                                                           |        🌞        |     🌞         |
+|  9   | [                                                                                 ](HW09) |         6        |      8         |
+| 10   | [                                                                                 ](HW10) |    Apr  2        |      4         |
+| 11   | [                                                                                 ](HW11) |         9        |     📚         |
+| 12   | [                                                                                 ](HW12) |        16        |     18         |
+| 13   | [                                                                                 ](HW13) |        23        |     25         |
+| 14   | [                                                                                 ](HW14) |        30        | May  2         |
+| 15   |                                                                                           |         7        |      9         |
+
+* 👨‍🏫 Lecture
+* 🧙 Tutorial (bring laptop)
+* 👨‍🔬 Lab (work on homework)
+* 🌞📚 no class
+
+# Syllabus
+
+## What to Expect
+* Your **final grade** is 100% Homework.
+    * Homework will typically have three levels. They are intended to be completed in order. (If the A- level was fun, try the A. If the A was fun, try the A+.)
+        * A-  (90): Easier project; more guided.
+        * A   (95): Harder project that builds off the A-.
+        * A+ (100): Open-ended mildly-terrifying project.
+        * NOTE: An unsuccessful attempt at the A- will score between 0-80 points depending on how far you got.
+            * If you fix it after the due date, you can score up to an 80.
+    * Style
+        * Straight-forward code/engineering that "gets the job done" will score the full points for its level.
+        * Code/engineering that "works" but is horrifying will lose 1-20 points.
+            * If you fix it, you can have all the points back.
+
+
+## Books
+* [FUNdaMENTALs of Design](https://pergatory.mit.edu/resources/fundamentals.html)
+
+
+## Inclusivity
+
+* Williams College values an inclusive environment, and so do I. In this class, we welcome anyone regardless of age, background, beliefs, ethnicity, gender, gender identity, gender expression, national origin, religious affiliation, sexual orientation, and other visible and non visible categories. I am available to address any questions or concerns in person or over email.
+
+## Health and Accessibility Resources
+
+* Students with disabilities or disabling conditions who experience barriers in this course are encouraged to contact me to discuss options for access and full course participation. The Office of Accessible Education is also available to facilitate the removal of barriers and to ensure access and reasonable accommodations.  Students with documented disabilities or disabling conditions of any kind who may need accommodations for this course or who have questions about appropriate resources are encouraged to contact the Office of Accessible Education at [oaestaff@williams.edu](mailto:oaestaff@williams.edu).
