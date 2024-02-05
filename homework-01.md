@@ -46,7 +46,7 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD (which is like...f
 # Videos
 
 ```diff
-- TODO: design Pac-Man in lecture and post video
+- TODO: draw, extrude, and print Pac-Man in lecture (and post video)
 ```
 
 # Notes
