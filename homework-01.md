@@ -20,7 +20,8 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD (which is like...f
   * 1x 3D-printed scraper from the built-in files on the printer in NOT-green
     * You can use this to clean off the print bed
   * 1x 3D-printed Pac-Man
-    * 27mm diameter circle
+    * body is 27mm diameter circle
+    * mouth looks reasonable
     * 3mm thick
   * 2x 3D-printed names in white
     * 1x for one team member
