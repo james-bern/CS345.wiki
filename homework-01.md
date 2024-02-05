@@ -112,6 +112,9 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 
 # Hints
 
+## Calipers
+* Use the Measure tool in LAYOUT to check your work. (How far is it from this corner to this corner, etc.)
+
 ## OpenSCAD
 <details><summary>👀 script to extrude a DXF (click to show)</summary>
 
