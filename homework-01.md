@@ -50,6 +50,7 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD (which is like...f
 
 ## LAYOUT
 LAYOUT is a DXF editor that feels a lot like Vim to me.
+
 It may be painful to learn, but once you know it, vroom vroom 🚀
 
 ### Common keyboard shortcuts
