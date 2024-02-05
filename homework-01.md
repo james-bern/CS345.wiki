@@ -2,7 +2,9 @@
 
 <img width="300" alt="image" src="https://github.com/james-bern/CS345/assets/5091875/c3453a7f-8ad3-4e54-a410-4e3bff61d734">
 
-# TODO: design Pac-Man in lecture and post video
+```diff
+- TODO: design Pac-Man in lecture and post video
+```
 
 # Hello
 
