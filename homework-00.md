@@ -62,9 +62,9 @@ I will break down this description from Wikipedia.
 A triangle mesh used in an STL has to follow certain rules (technically, it must be **manifold** and **watertight**).
 (Note: Sometimes, you may get lucky, and Bambu Studio will "figure it out," but you probably shouldn't rely on this.)
 
-* Here are some valid-looking triangle mesh.
-  * Note how the triangle corners are all touching other corners (you never have a corner touching the middle of an edge.)
-  * We can't see through it to confirm, but it looks like the mesh is a single watertight shell (like an eggshell or "skin;" [PS check out Keenan Crane's cow](https://twitter.com/keenanisalive/status/1459908459516866565?lang=en))
+* Here are a couple valid-looking triangle meshes.
+  * Note how triangle corners only touch other corners (you never have a corner touching the middle of an edge.)
+  * We can't be 100% sure just seeing them from one agnle, but it looks like each mesh is a single watertight shell with no holes or "zero thickness" walls running through the middle (each mesh is like an eggshell or "skin;" [PS check out Keenan Crane's cow](https://twitter.com/keenanisalive/status/1459908459516866565?lang=en))
 <img height="250" alt="image" src="https://github.com/james-bern/CS345/assets/5091875/82b13d6d-2d06-41fd-9e87-659abe0a340a">
 <img height="250" alt="image" src="https://github.com/james-bern/CS345/assets/5091875/558a2f45-0b00-4636-a79c-98e202298517">
 
