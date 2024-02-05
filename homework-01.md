@@ -12,21 +12,33 @@ Finally, we'll take our first steps from 2D -> 3D, in OpenSCAD (which is like...
 
 # Spec
 * **A- Level**
-  * 2x 3D-printed names
+  * 1x 3D-printed scraper from the built-in files on the printer in NOT-green
+    * You can use this to clean off the print bed
+  * 2x 3D-printed names in white
     * 1x for one team member
     * 1x for the other team member
-    * NOTE: do whatever you want so long as I can read it and your name is a single piece of plastic)
-  * 2x 3D-printed puzzle pieces
+    * NOTE: do whatever you want so long as I can read it and your name is a single piece of plastic
+    * NOTE: leave these on your shelf for the rest of the semester; this is your shelf now
+  * 2x 3D-printed puzzle pieces in NOT-green
     * 1x should fit snugly inside the green jig's hole
       * NOTE: it should be the same thickness as the green jig (when dropped into the hole, it should be flush with the top surface of the green jig)
     * 1x should fit snugly over the green jig's post
       * NOTE: the circles on the green jig are [concentric](https://en.wikipedia.org/wiki/Concentric_objects)
       * NOTE: the outside of the second puzzle piece should be a circle (like a small bottle opener) with the same radius as the green jig's (outer) circular post
 * **A  Level**
+  * Everything from all previous levels.
+  * 1x 3D-printed replica of the jig itself in NOT-green
 * **A+ Level**:
-
+  * Everything from all previous levels.
+  * 1x A Cantor Dust castle exactly like mine
+  * 1x Cantor Dust castle or other visually-pleasing fractal art object of your own creation ✨🙂
 # Notes
+## Calipers
 * You can use a caliper 3 different ways (outside, inside, depth.) If you aren't sure, ask! (This is practice for asking questions.)
+## LAYOUT
+* `Help` -> `Keyboard Equivalents`
+* (Z)ero snaps to the origin.
+
 
 # Hints
 * 
