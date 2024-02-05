@@ -12,24 +12,12 @@ Finally, we'll take our first steps from 2D -> 3D, in OpenSCAD (which is like...
 
 # Specification
 * **A- Level**
-  * 3D-printed names of all team members.
-  * 3D-printed jig 
+  * 2x 3D-printed names (1x for one team member; 1x for the other team member)
+    * NOTE: do whatever you want so long as I can read it and your name is a single piece of plastic)
+  * 2x 3D-printed puzzle pieces (1x should fit snugly inside the green jig's hole; 1x should fit snugly over the green jig's post)
+    * NOTE: both circles on the green jig are concentric
+    * NOTE: the outside of the second puzzle piece should be a circle the same radius as the green jig's outer circle
 * **A  Level**
-  * In a text editor, create a dxf of Pac-Man (see teaser image).
-  * In a text editor, create a watertight stl of a rectangular pyramid.
 * **A+ Level**:
-  * In a text editor, create a 2D dxf of one of the ghosts from Pac-Man (see teaser image).
-    * Include eyeballs and pupils.
-    * Make sure its feet are nicely rounded.
-  * In a text editor, create an stl of a little house.
-    * The roof should extend beyond the walls (see teaser image).
-
-# Submission Checklist
-Submit the following **physical objects** at the **beginning of lecture on tuesday**:
-* Handwritten names of all group members.
-* 1x printed screenshots of your highest level dxf in either dxfviewer or LAYOUT
-* 3x printed screenshots (1x in 3D Viewer/Preview; 1x in Bambu Studio; 1x MeshLabJS) of your highest level stl
 
 # Notes
-* You can think in inches (in) if you like, but I personally think in millimeters (mm).
-  * There are 25.4 millimeters per inch.
