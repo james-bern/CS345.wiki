@@ -2,7 +2,7 @@
 
 # Hello
 
-Let's experience the only good piece of software ever written, LAYOUT! 💖
+Let us experience the only good piece of software ever written, LAYOUT! 💖
 
 The ability to rapidly make 2D drawings of parts is beyond [OP](https://www.businessinsider.com/guides/tech/op-meaning) and literally nobody knows it (except for me and my friend John) 🚀 Have I mentioned John yet? Maybe he'll give a guest lecture! 🤖
 
