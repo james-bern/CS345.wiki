@@ -63,7 +63,7 @@ A triangle mesh used in an STL has to follow certain rules (technically, it must
 (Note: Sometimes, you may get lucky, and Bambu Studio will "figure it out," but you probably shouldn't rely on this.)
 
 * Here is a wondeful looking triangle mesh.
-  * Note how triangle's corners are all touching other triangle's corners (never the middle of an edge.)
+  * Note how the triangle corners are all touching other corners (you never have a corner touching the middle of an edge.)
   * We can't see through it to confirm, but it looks like the mesh is a single watertight shell ([like Keenan Crane's cow](https://twitter.com/keenanisalive/status/1459908459516866565?lang=en))
 <img height="250" alt="image" src="https://github.com/james-bern/CS345/assets/5091875/82b13d6d-2d06-41fd-9e87-659abe0a340a">
 
