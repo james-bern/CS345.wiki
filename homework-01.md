@@ -83,14 +83,15 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 * two-click `i`ntersect
 * one-click `I`ntersect
 
-### Bambu Studio
-* You can scale and rotate parts inside of Bambu Studio. This can be a handy trick, though is a little sus (why was your drawing the wrong size to begin with?)
-
 ### Other tips
 * `Help` -> `Keyboard Equivalents` shows all the keyboard shortcuts;
 * if you zoom around to fast and can't find your drawing, click the `Extents` button at the bottom 
 * the Offset tool can be very useful for this homework; it doesn't have a default hotkey, but I tend to set it to `F8` in `File` -> `Configure Preferences...` -> `Hotkeys
 * you can fillet with radius zero; this creates a sharp corner and can also be used to trim
 * as with many tools in LAYOUT, right-clicking on the Circle icon will give you many other cool tools beyond what you get by pressing `c` on the keyboard
+
+## Bambu Studio
+* You can scale and rotate parts inside of Bambu Studio. This can be a handy trick, though is a little sus (why was your drawing the wrong size to begin with?)
+
 
 # Hints
