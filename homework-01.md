@@ -26,7 +26,7 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD (which is like...f
   * 2x 3D-printed names in white
     * 1x for one team member
     * 1x for the other team member
-    * NOTE: do whatever you want so long as I can read it and your name is a single piece of plastic
+    * NOTE: do whatever you want so long as I can read it and your name is a single piece of plastic (also maybe don't make it like...huge)
     * NOTE: leave these on your shelf for the rest of the semester; this is your shelf now
   * 2x 3D-printed puzzle pieces in NOT-green
     * 1x should fit snugly inside the green jig's hole
@@ -82,6 +82,9 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 * set `q`uality -> `0`-`5` by clicking
 * two-click `i`ntersect
 * one-click `I`ntersect
+
+### Bambu Studio
+* You can scale and rotate parts inside of Bambu Studio. This can be a handy trick, though is a little sus (why was your drawing the wrong size to begin with?)
 
 ### Other tips
 * `Help` -> `Keyboard Equivalents` shows all the keyboard shortcuts;
