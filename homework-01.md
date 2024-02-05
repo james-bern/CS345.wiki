@@ -34,7 +34,7 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD (which is like...f
       * NOTE: you'll need to make an account
 * **A+ Level**:
   * Everything from all previous levels.
-  * 1x A Cantor Dust castle exactly like mine
+  * 1x Cantor Dust castle exactly like mine
   * 1x Cantor Dust castle or other visually-pleasing fractal art object of your own creation ✨🙂
 # Notes
 ## Calipers
