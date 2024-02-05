@@ -1,5 +1,8 @@
 ![image](https://github.com/james-bern/CS345/assets/5091875/7d8b0c3a-fc9c-4b7a-8e5f-d09eb0c5570b)
 
+<img width="300" alt="image" src="https://github.com/james-bern/CS345/assets/5091875/c3453a7f-8ad3-4e54-a410-4e3bff61d734">
+
+
 # Hello
 
 Let us experience the only good piece of software ever written, LAYOUT! 💖
@@ -36,28 +39,46 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD (which is like...f
   * Everything from all previous levels.
   * 1x Cantor Dust castle exactly like mine
   * 1x Cantor Dust castle or other visually-pleasing fractal art object of your own creation ✨🙂
+
 # Notes
+
 ## Calipers
-* You can use a caliper 3 different ways (outside, inside, depth.) If you aren't sure, ask! (This is practice for asking questions.)
+* You can use a caliper 3 different ways (outside, inside, depth.)
+  * If you don't know/forget, then ask! 🙂👍
+
 ## LAYOUT
 LAYOUT is a DXF editor that feels a lot like Vim to me.
 It may be painful to learn, but once you know it, vroom vroom 🚀
 
-`Help` -> `Keyboard Equivalents` shows all the keyboard shortcuts, here are the ones I use the most:
-* draw a `l`ine, `c`ircle,`b`ox
-* 'f'illet
-* 'M'easure
-* 's'elect or 'd'eselect...
-  * 'a'll
-  * 'q'uality + '0'-'5'
-* 'q'uality + '0'-'5'
-* snap to...
-  * `z`ero (the origin)
+`Help` -> `Keyboard Equivalents` shows all the keyboard shortcuts; here are some I use a lot:
+* draw a `l`ine or `c`ircle or `b`ox
+* snap your mouse-click to...
+  * `z`ero (the origin); NOTE: pressing 'z' also "does the click for you"
   * `e`ndpoint (of a line/arc)
   * `m`iddle (of a line/arc)
   * `q`uad of a line/arc
   * `p`erpendicular to a line
+* `s`elect or `d`eselect...
+  * `a`ll
+  * `q`uality -> `0`-`5`
+* you can do these things with a selection...
+  * `Backspace` to delete
+  * `m`ove (translate)
+  * `S`cale
+  * `r`otate
+  * linear c`O`py
+  * `R`otational copy
+  * mirror in `X` or `Y`
+* `f`illet two lines
+* `M`easure distance between two points
+* two-click `i`ntersect
+* one-click `I`ntersect
+* set `q`uality -> `0`-`5` by clicking
+
+Other tips:
+* if you zoom around to fast and can't find your drawing, click the `Extents` button at the bottom 
+* the Offset tool can be very useful for this homework; it doesn't have a default hotkey, but I tend to set it to `F8` in `File` -> `Configure Preferences...` -> `Hotkeys
+* you can fillet with radius zero; this creates a sharp corner and can also be used to trim
+* as with many tools in LAYOUT, right-clicking on the Circle icon will give you many other cool tools beyond what you get by pressing `c` on the keyboard
 
 # Hints
-* You can fillet with radius zero; this creates a sharp corner.
-* NOTE: as with many tools in LAYOUT, right-clicking on the Circle icon will give you other choices
