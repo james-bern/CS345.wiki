@@ -12,11 +12,15 @@ Finally, we'll take our first steps from 2D -> 3D, in OpenSCAD (which is like...
 
 # Spec
 * **A- Level**
-  * 2x 3D-printed names (1x for one team member; 1x for the other team member)
+  * 2x 3D-printed names
+    * 1x for one team member
+    * 1x for the other team member
     * NOTE: do whatever you want so long as I can read it and your name is a single piece of plastic)
-  * 2x 3D-printed puzzle pieces (1x should fit snugly inside the green jig's hole; 1x should fit snugly over the green jig's post)
-    * NOTE: both circles on the green jig are concentric
-    * NOTE: the outside of the second puzzle piece should be a circle the same radius as the green jig's outer circle
+  * 2x 3D-printed puzzle pieces
+    * 1x should fit snugly inside the green jig's hole
+    * 1x should fit snugly over the green jig's post
+      * NOTE: the circles on the green jig are [concentric](https://en.wikipedia.org/wiki/Concentric_objects)
+      * NOTE: the outside of the second puzzle piece should be a circle (like a small bottle opener) with the same radius as the green jig's (outer) circular post
 * **A  Level**
 * **A+ Level**:
 
