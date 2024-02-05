@@ -34,11 +34,11 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD.
       * (also maybe don't make it like...huge)
     * NOTE: leave these on your shelf for the rest of the semester; this is your shelf now
   * 2x 3D-printed puzzle pieces in NOT-green
-    * 1x should fit snugly inside the green jig's hole
-      * NOTE: it should be the same thickness as the green jig (when dropped into the hole, it should be flush with the top surface of the green jig)
     * 1x should fit snugly over the green jig's post
       * NOTE: the circles on the green jig are [concentric](https://en.wikipedia.org/wiki/Concentric_objects)
       * NOTE: the outside of the second puzzle piece should be a circle (like a small bottle opener) with the same radius as the green jig's (outer) circular post
+    * 1x should fit snugly inside the green jig's hole
+      * NOTE: it should be the same thickness as the green jig (when dropped into the hole, it should be flush with the top surface of the green jig)
 * **A  Level**
   * Everything from all previous levels.
   * Choose 1:
@@ -71,6 +71,8 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 
 ### Common keyboard shortcuts
 * draw a `l`ine or `c`ircle or `b`ox
+  * NOTE: holding `Shift` while drawing a line will snap its angle to 15 degree increments
+    * NOTE: if this does NOT work in Parallels, select `Optimize for Games` in Parallels; ([guide here](https://download.parallels.com/desktop/v14/docs/en_US/Parallels%20Desktop%20User%27s%20Guide/37215.htm))
 * snap your mouse-click to...
   * `z`ero (the origin); NOTE: pressing 'z' also "does the click for you"
   * `e`ndpoint (of a line/arc)
