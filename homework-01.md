@@ -1,6 +1,6 @@
 ![image](https://github.com/james-bern/CS345/assets/5091875/7d8b0c3a-fc9c-4b7a-8e5f-d09eb0c5570b)
 
-# Summary
+# Intro
 
 Let's experience the only good piece of software ever written, LAYOUT! 💖
 
@@ -10,7 +10,7 @@ We will also use calipers. A caliper is like a ruler, much like how C is like Ja
 
 Finally, we'll take our first steps from 2D -> 3D, in OpenSCAD (which is like...fine) and Conversation (which is kind of glitchy, but also kind of 🔥🔥🔥) I promise we will get to SolidWorks eventually, but for the first few weeks I want you to see how powerful you can be without a heavy $4000+ CAD program.
 
-# Specification
+# Spec
 * **A- Level**
   * 2x 3D-printed names (1x for one team member; 1x for the other team member)
     * NOTE: do whatever you want so long as I can read it and your name is a single piece of plastic)
