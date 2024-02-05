@@ -29,7 +29,7 @@ Finally, we'll take our first steps from 2D -> 3D, in OpenSCAD (which is like...
   * Everything from all previous levels.
   * Choose 1:
     * 1x 3D-printed replica of the jig itself in NOT-green
-    * 1x printed screenshot of 2-3 hours of progress at https://online.tipp10.com/en/training/
+    * 1x printed screenshot of 2+ hours of progress at https://online.tipp10.com/en/training/
       * NOTE: only choose this option if you cannot yet type quickly without looking; no one is born knowing how to type without looking; if you don't know how yet, there's no time like the present! 🙂👍
       * NOTE: you'll need to make an account
 * **A+ Level**:
