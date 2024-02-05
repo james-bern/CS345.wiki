@@ -94,6 +94,10 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 * you can fillet with radius zero; this creates a sharp corner and can also be used to trim
 * as with many tools in LAYOUT, right-clicking on the Circle icon will give you many other cool tools beyond what you get by pressing `c` on the keyboard
 
+## OpenSCAD
+```diff
+- TODO: add a script for extruding a dxf inside OpenSCAD
+
 ## Bambu Studio
 * You can scale and rotate parts inside of Bambu Studio. This can be a handy trick, though is a little sus (why was your drawing the wrong size to begin with?)
 
