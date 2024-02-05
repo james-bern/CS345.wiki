@@ -1,6 +1,6 @@
 ![image](https://github.com/james-bern/CS345/assets/5091875/7d8b0c3a-fc9c-4b7a-8e5f-d09eb0c5570b)
 
-# Intro
+# Hello
 
 Let's experience the only good piece of software ever written, LAYOUT! 💖
 
@@ -21,3 +21,7 @@ Finally, we'll take our first steps from 2D -> 3D, in OpenSCAD (which is like...
 * **A+ Level**:
 
 # Notes
+* You can use a caliper 3 different ways (outside, inside, depth.) If you aren't sure, ask! (This is practice for asking questions.)
+
+# Hints
+* 
