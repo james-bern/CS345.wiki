@@ -91,6 +91,7 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 
 ### Other tips
 * `Help` -> `Keyboard Equivalents` shows all the keyboard shortcuts;
+* the `Clean` button on the right-hand side will fix up your drawing (try this if OpenSCAD is mad)
 * if you zoom around to fast and can't find your drawing, click the `Extents` button at the bottom 
 * the Offset tool can be very useful for this homework; it doesn't have a default hotkey, but I tend to set it to `F8` in `File` -> `Configure Preferences...` -> `Hotkeys
 * you can fillet with radius zero; this creates a sharp corner and can also be used to trim
