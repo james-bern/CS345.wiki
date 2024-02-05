@@ -23,7 +23,8 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD (which is like...f
   * 2x 3D-printed names in NOT-green
     * 1x for one team member
     * 1x for the other team member
-    * NOTE: do whatever you want so long as I can read it and your name is a single piece of plastic (also maybe don't make it like...huge)
+    * NOTE: using the Text tool is definitely NOT allowed
+    * NOTE: otherwise, do whatever you want so long as I can read it and your name is a single piece of plastic (also maybe don't make it like...huge)
     * NOTE: leave these on your shelf for the rest of the semester; this is your shelf now
   * 2x 3D-printed puzzle pieces in NOT-green
     * 1x should fit snugly inside the green jig's hole
