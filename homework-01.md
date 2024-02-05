@@ -18,6 +18,7 @@ Finally, we'll take our first steps from 2D -> 3D, in OpenSCAD (which is like...
     * NOTE: do whatever you want so long as I can read it and your name is a single piece of plastic)
   * 2x 3D-printed puzzle pieces
     * 1x should fit snugly inside the green jig's hole
+      * NOTE: it should be the same thickness as the green jig (when dropped into the hole, it should be flush with the top surface of the green jig)
     * 1x should fit snugly over the green jig's post
       * NOTE: the circles on the green jig are [concentric](https://en.wikipedia.org/wiki/Concentric_objects)
       * NOTE: the outside of the second puzzle piece should be a circle (like a small bottle opener) with the same radius as the green jig's (outer) circular post
