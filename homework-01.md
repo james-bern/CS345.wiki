@@ -52,7 +52,7 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD (which is like...f
 LAYOUT is a DXF editor that feels a lot like Vim to me.
 It may be painful to learn, but once you know it, vroom vroom 🚀
 
-`Help` -> `Keyboard Equivalents` shows all the keyboard shortcuts; here are some I use a lot:
+### Common keyboard shortcuts
 * draw a `l`ine or `c`ircle or `b`ox
 * snap your mouse-click to...
   * `z`ero (the origin); NOTE: pressing 'z' also "does the click for you"
@@ -77,7 +77,8 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 * one-click `I`ntersect
 * set `q`uality -> `0`-`5` by clicking
 
-Other tips:
+### Other tips
+* `Help` -> `Keyboard Equivalents` shows all the keyboard shortcuts;
 * if you zoom around to fast and can't find your drawing, click the `Extents` button at the bottom 
 * the Offset tool can be very useful for this homework; it doesn't have a default hotkey, but I tend to set it to `F8` in `File` -> `Configure Preferences...` -> `Hotkeys
 * you can fillet with radius zero; this creates a sharp corner and can also be used to trim
