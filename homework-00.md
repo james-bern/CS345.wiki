@@ -64,7 +64,7 @@ A triangle mesh used in an STL has to follow certain rules (technically, it must
 
 * Here is a wondeful looking triangle mesh.
   * Note how the triangle corners are all touching other corners (you never have a corner touching the middle of an edge.)
-  * We can't see through it to confirm, but it looks like the mesh is a single watertight shell ([like Keenan Crane's cow](https://twitter.com/keenanisalive/status/1459908459516866565?lang=en))
+  * We can't see through it to confirm, but it looks like the mesh is a single watertight shell (like an eggshell or "skin;" [PS check out Keenan Crane's cow](https://twitter.com/keenanisalive/status/1459908459516866565?lang=en))
 <img height="250" alt="image" src="https://github.com/james-bern/CS345/assets/5091875/82b13d6d-2d06-41fd-9e87-659abe0a340a">
 
 <hr>
@@ -77,7 +77,7 @@ A triangle mesh used in an STL has to follow certain rules (technically, it must
 
 <hr>
 
-* Rule #2: The overall mesh should form a single, watertight "shell" (like an egg.) (Details: You can also have like...two eggs, side by side, but you can't have an egg with two compartments.)
+* Rule #2: The overall mesh should form a single, watertight "shell" (like an eggshell or "skin.") (Details: You can also have like...two eggs, side by side, but you can't have an egg with two compartments.)
   * The left mesh is not a single shell; it has two "compartments" that touch along a plane.
 
 <img height="300" alt="image" src="https://github.com/james-bern/CS345/assets/5091875/2faeaee5-6f5d-423c-85dd-11739849aa05">
