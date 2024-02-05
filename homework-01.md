@@ -43,13 +43,14 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD (which is like...f
   * 1x Cantor Dust castle exactly like mine
   * 1x Cantor Dust castle or other visually-pleasing fractal art object of your own creation ✨🙂
 
-# Videos
 
+
+# Notes
+
+## Videos
 ```diff
 - TODO: draw, extrude, and print Pac-Man in lecture (and post video)
 ```
-
-# Notes
 
 ## Calipers
 * You can use a caliper 3 different ways (outside, inside, depth.)
