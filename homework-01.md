@@ -84,6 +84,7 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 * `f`illet two lines
 * `M`easure distance between two points
 * `.` hides/shows the dots
+* 'j'oin two lines (removes the dot)
 * set `q`uality -> `0`-`5` by clicking
 * two-click `i`ntersect
 * one-click `I`ntersect
