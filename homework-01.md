@@ -111,9 +111,7 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 # Hints
 
 ## OpenSCAD
-### extruding a DXF
-Try to figure this out on your own first.
-<details><summary>👀</summary>
+<details><summary>👀 script to extrude a DXF 👀</summary>
 
 ```c
 dxf_filename = "pacman.dxf";
