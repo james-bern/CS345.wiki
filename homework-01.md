@@ -110,7 +110,7 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 
 # Hints
 
-## OpenSCAD
+## extruding a dxf in OpenSCAD
 ```c
 dxf_filename = "pacman.dxf";
 extrusion_height = 3.0;
