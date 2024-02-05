@@ -40,20 +40,24 @@ Finally, we'll take our first steps from 2D -> 3D, in OpenSCAD (which is like...
 ## Calipers
 * You can use a caliper 3 different ways (outside, inside, depth.) If you aren't sure, ask! (This is practice for asking questions.)
 ## LAYOUT
-LAYOUT feels a lot like Vim to me.
+LAYOUT is a DXF editor that feels a lot like Vim to me.
 It may be painful to learn, but once you know it, vroom vroom 🚀
 
 `Help` -> `Keyboard Equivalents` shows all the keyboard shortcuts, here are the ones I use the most:
-* 'm'easure
-* 's'elect
-* 'd'eselect
-* Snaps
+* draw a `l`ine, `c`ircle,`b`ox
+* 'f'illet
+* 'M'easure
+* 's'elect or 'd'eselect...
+  * 'a'll
+  * 'q'uality + '0'-'5'
+* 'q'uality + '0'-'5'
+* snap to...
   * `z`ero (the origin)
   * `e`ndpoint (of a line/arc)
   * `m`iddle (of a line/arc)
   * `q`uad of a line/arc
-* snap to 
-
+  * `p`erpendicular to a line
 
 # Hints
-* 
+* You can fillet with radius zero; this creates a sharp corner.
+* NOTE: as with many tools in LAYOUT, right-clicking on the Circle icon will give you other choices
