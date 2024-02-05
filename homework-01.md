@@ -2,6 +2,7 @@
 
 <img width="300" alt="image" src="https://github.com/james-bern/CS345/assets/5091875/c3453a7f-8ad3-4e54-a410-4e3bff61d734">
 
+# TODO: design Pac-Man in lecture and post video
 
 # Hello
 
@@ -19,11 +20,9 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD (which is like...f
 * **A- Level**
   * 1x 3D-printed scraper from the built-in files on the printer in NOT-green
     * You can use this to clean off the print bed
-  * 1x 3D-printed Pac-Man
-    * body is 27mm diameter circle
-    * mouth looks reasonable
-    * 3mm thick
-  * 2x 3D-printed names in white
+  * 1x 3D-printed Pac-Man in NOT-green
+    * NOTE: it should match my template almost exactly
+  * 2x 3D-printed names in NOT-green
     * 1x for one team member
     * 1x for the other team member
     * NOTE: do whatever you want so long as I can read it and your name is a single piece of plastic (also maybe don't make it like...huge)
