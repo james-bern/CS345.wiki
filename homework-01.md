@@ -18,6 +18,7 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD (which is like...f
 * **A- Level**
   * 1x 3D-printed scraper from the built-in files on the printer in NOT-green
     * You can use this to clean off the print bed
+    * NOTE: this is a knife, albeit a very dull one
   * 1x 3D-printed Pac-Man in NOT-green
     * NOTE: it should match my template almost exactly
   * 2x 3D-printed names in NOT-green
