@@ -27,7 +27,10 @@ Finally, we'll take our first steps from 2D -> 3D, in OpenSCAD (which is like...
       * NOTE: the outside of the second puzzle piece should be a circle (like a small bottle opener) with the same radius as the green jig's (outer) circular post
 * **A  Level**
   * Everything from all previous levels.
-  * 1x 3D-printed replica of the jig itself in NOT-green
+  * Choose 1:
+    * 1x 3D-printed replica of the jig itself in NOT-green
+    * (if you cannot yet type quickly  without looking) 1x printed screenshot of 2-3 hours of progress at https://online.tipp10.com/en/training/
+      * NOTE: you'll need to make an account
 * **A+ Level**:
   * Everything from all previous levels.
   * 1x A Cantor Dust castle exactly like mine
@@ -36,8 +39,14 @@ Finally, we'll take our first steps from 2D -> 3D, in OpenSCAD (which is like...
 ## Calipers
 * You can use a caliper 3 different ways (outside, inside, depth.) If you aren't sure, ask! (This is practice for asking questions.)
 ## LAYOUT
+
 * `Help` -> `Keyboard Equivalents`
-* (Z)ero snaps to the origin.
+* snaps
+  * `Z`ero (the origin)
+  * `E`ndpoint (of a line/arc)
+  * `M`iddle (of a line/arc)
+  * `Q`uad of a line/arc
+* snap to 
 
 
 # Hints
