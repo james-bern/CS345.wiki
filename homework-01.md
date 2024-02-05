@@ -40,13 +40,18 @@ Finally, we'll take our first steps from 2D -> 3D, in OpenSCAD (which is like...
 ## Calipers
 * You can use a caliper 3 different ways (outside, inside, depth.) If you aren't sure, ask! (This is practice for asking questions.)
 ## LAYOUT
+LAYOUT feels a lot like Vim to me.
+It will be painful to learn, but once you know it, vroom vroom 🚀
 
-* `Help` -> `Keyboard Equivalents`
-* snaps
-  * `Z`ero (the origin)
-  * `E`ndpoint (of a line/arc)
-  * `M`iddle (of a line/arc)
-  * `Q`uad of a line/arc
+`Help` -> `Keyboard Equivalents` shows all the keyboard shortcuts, here are the ones I use the most:
+* 'm'easure
+* 's'elect
+* 'd'eselect
+* Snaps
+  * `z`ero (the origin)
+  * `e`ndpoint (of a line/arc)
+  * `m`iddle (of a line/arc)
+  * `q`uad of a line/arc
 * snap to 
 
 
