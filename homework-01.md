@@ -117,4 +117,4 @@ linear_extrude(extrusion_height)
 ```
 
 ## Bambu Studio
-* You can scale and rotate parts inside of Bambu Studio. This can be a handy trick, though is a little sus (why was your drawing the wrong size to begin with?)
+* You can scale and rotate parts inside of Bambu Studio. This can be a handy trick, though is a little sus (why was your drawing the wrong size to begin with? 🤔)
