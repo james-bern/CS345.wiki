@@ -2,7 +2,7 @@
 
 # Summary
 
-Let's learn about two important filetypes, the DXF and the STL! 🙂👍
+Let's experience two important filetypes, the DXF and the STL! 🙂👍
 
 We will see these over and over for the next few weeks.
 
