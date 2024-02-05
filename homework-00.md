@@ -59,8 +59,8 @@ I will break down this description from Wikipedia.
 
 ### Triangle mesh
 
-The triangle meshes we use in an STL have rules that you need to follow (mathematically, they must be **manifold** and **watertight**).
-(Note: Sometimes, you may get lucky, and Bambu Studio will "figure it out," but you shouldn't depend on this.)
+A triangle mesh used in an STL has to follow certain rules (technically, it must be **manifold** and **watertight**).
+(Note: Sometimes, you may get lucky, and Bambu Studio will "figure it out," but you probably shouldn't rely on this.)
 
 * Here is a wondeful looking triangle mesh.
   * Note how triangle's corners are all touching other triangle's corners (never the middle of an edge.)
