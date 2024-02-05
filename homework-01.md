@@ -6,9 +6,9 @@ Let's experience the only good piece of software ever written, LAYOUT! 💖
 
 The ability to rapidly make 2D drawings of parts is beyond OP and literally nobody knows it (besides me and my friend John.) 🚀 Have I mentioned John yet? Maybe he'll give a guest lecture! 🤖
 
-We will also use calipers. Calipers are like rulers, similarly to how C is like Java. 😉 Basically, calipers are what they should have been telling you about in high-school instead of protractors. Alas. There's no time like the present 📏
+We will also use calipers. Calipers are like rulers, much like how C is like Java. 😇 Basically, calipers are what they should have been telling you about in high-school instead of protractors. Alas. There's no time like the present. What a time to be alive! 📏
 
-Finally, we'll take our first steps from 2D -> 3D, in OpenSCAD (which is like...fine) and Conversation (which is still kind of glitchy, but is also kind of 🔥.) We will get to SolidWorks eventually, but first I want you to see how powerful you can be without a $4000+ CAD program.
+Finally, we'll take our first steps from 2D -> 3D, in OpenSCAD (which is like...fine) and Conversation (which is kind of glitchy, but also kind of 🔥🔥🔥.) I promise we will get to SolidWorks eventually, but for the first few weeks I want you to see how powerful you can be without a heavy $4000+ CAD program.
 
 # Specification
 * **A- Level**
