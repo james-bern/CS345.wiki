@@ -74,9 +74,10 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
   * mirror in `X` or `Y`
 * `f`illet two lines
 * `M`easure distance between two points
+* `.` hides/shows the dots
+* set `q`uality -> `0`-`5` by clicking
 * two-click `i`ntersect
 * one-click `I`ntersect
-* set `q`uality -> `0`-`5` by clicking
 
 ### Other tips
 * `Help` -> `Keyboard Equivalents` shows all the keyboard shortcuts;
