@@ -95,12 +95,20 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 * as with many tools in LAYOUT, right-clicking on the Circle icon will give you many other cool tools beyond what you get by pressing `c` on the keyboard
 
 ## OpenSCAD
-```diff
-- TODO: add a script for extruding a dxf inside OpenSCAD
+* If you want OpenSCAD on your own personal computer, I recommend installing a Development Snapshot and enabling Manifold. This will make rendering (to STL) muuuch faster.
+
+
+# Hints
+
+## OpenSCAD
+```c
+dxf_filename = "pacman.dxf";
+extrusion_height = 3.0;
+$fn = 64; // number of line segments used when discretizing a complete circle
+linear_extrude(extrusion_height)
+  scale([25.4, 25.4, 25.4]) // NOTE: OMAX exports in inches
+    import(dxf_filename);
 ```
 
 ## Bambu Studio
 * You can scale and rotate parts inside of Bambu Studio. This can be a handy trick, though is a little sus (why was your drawing the wrong size to begin with?)
-
-
-# Hints
