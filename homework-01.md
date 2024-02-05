@@ -2,10 +2,6 @@
 
 <img width="300" alt="image" src="https://github.com/james-bern/CS345/assets/5091875/c3453a7f-8ad3-4e54-a410-4e3bff61d734">
 
-```diff
-- TODO: design Pac-Man in lecture and post video
-```
-
 # Hello
 
 Let us experience the only good piece of software ever written, LAYOUT! 💖
@@ -46,6 +42,12 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD (which is like...f
   * Everything from all previous levels.
   * 1x Cantor Dust castle exactly like mine
   * 1x Cantor Dust castle or other visually-pleasing fractal art object of your own creation ✨🙂
+
+# Videos
+
+```diff
+- TODO: design Pac-Man in lecture and post video
+```
 
 # Notes
 
