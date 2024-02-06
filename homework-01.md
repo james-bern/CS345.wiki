@@ -109,7 +109,7 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 * If you want OpenSCAD on your own personal computer, I recommend installing a Development Snapshot and enabling Manifold. This will make rendering (to STL) muuuch faster.
 
 
-# ✨ Hints
+# 🦄 Hints
 
 ## Calipers
 * Use the Measure tool in LAYOUT to check your work. (How far is it from this corner to this corner, etc.)
