@@ -14,7 +14,7 @@
 
 * **Homework** is released on Tuesday and is due on the following **Tuesday, in-person, at the beginning of lecture.**
 * **Lectures** are Tuesday and Thursday in TCL 206 from 9:55 - 11:10 am.
-* **Lab** is Tuesday in Hopper 016.
+* **Lab** is Tuesday in Hopper (South Science) 016.
     * Lab Section 03 is from 1 - 2:30 pm.
     * Lab Section 04 is from 2:30 - 4 pm.
 
