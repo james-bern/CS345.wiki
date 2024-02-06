@@ -121,7 +121,8 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 <hr>
 
 # 👀 Spoilers
-## OpenSCAD
+<details><summary>OpenSCAD</summary>
+
 ```c
 dxf_filename = "pacman.dxf";
 extrusion_height = 3.0;
@@ -130,3 +131,4 @@ linear_extrude(extrusion_height)
   scale([25.4, 25.4, 25.4]) // NOTE: OMAX exports in inches
     import(dxf_filename);
 ```
+</details>
