@@ -108,8 +108,6 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 ## OpenSCAD
 * If you want OpenSCAD on your own personal computer, I recommend installing a Development Snapshot and enabling Manifold. This will make rendering (to STL) muuuch faster.
 
-<hr>
-
 # ✨🦄 Hints
 
 ## Calipers
@@ -117,8 +115,6 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 
 ## Bambu Studio
 * You can scale and rotate parts inside of Bambu Studio. This can be a handy trick, though is a little sus (why was your drawing the wrong size to begin with? 🤔)
-
-<hr>
 
 # 👀 Spoilers
 <details><summary>OpenSCAD</summary>
