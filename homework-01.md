@@ -114,6 +114,10 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 ## Calipers
 * Use the Measure tool in LAYOUT to check your work. (How far is it from this corner to this corner, etc.)
 
+## Bambu Studio
+* You can scale and rotate parts inside of Bambu Studio. This can be a handy trick, though is a little sus (why was your drawing the wrong size to begin with? 🤔)
+
+# Spoilers
 ## OpenSCAD
 <details><summary>👀 script to extrude a DXF (click to show)</summary>
 
@@ -126,6 +130,3 @@ linear_extrude(extrusion_height)
     import(dxf_filename);
 ```
 </details>
-
-## Bambu Studio
-* You can scale and rotate parts inside of Bambu Studio. This can be a handy trick, though is a little sus (why was your drawing the wrong size to begin with? 🤔)
