@@ -8,7 +8,7 @@
 
 ### Links
 <!-- * [Lab Open Hours](https://docs.google.com/spreadsheets/d/1RMnAX-a_dZqIZU0KUKtYfLQkDUp_5aErHFWLoeoXJ4Y/edit?usp=sharing) -->
-* (Coming Soon) Lecture Videos
+* [https://williams.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22a4b93f3e-8524-4990-a468-b10e01124816%22](Lecture Videos)
 
 ### Tentative Calendar
 
