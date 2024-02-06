@@ -49,6 +49,7 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD.
 * **A+ Level**:
   * Everything from all previous levels.
   * 1x Cantor Dust castle exactly like mine
+    NOTE: I designed this in LAYOUT and recommend you do the same 🙂👍
   * 1x visually-pleasing fractal art object of your own creation ✨🙂
 
 
