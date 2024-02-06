@@ -52,7 +52,7 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD.
 
 
 
-# Notes
+# 📚 Notes
 
 ## Videos
 ```diff
@@ -109,7 +109,7 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 * If you want OpenSCAD on your own personal computer, I recommend installing a Development Snapshot and enabling Manifold. This will make rendering (to STL) muuuch faster.
 
 
-# Hints
+# ✨ Hints
 
 ## Calipers
 * Use the Measure tool in LAYOUT to check your work. (How far is it from this corner to this corner, etc.)
@@ -117,7 +117,7 @@ It may be painful to learn, but once you know it, vroom vroom 🚀
 ## Bambu Studio
 * You can scale and rotate parts inside of Bambu Studio. This can be a handy trick, though is a little sus (why was your drawing the wrong size to begin with? 🤔)
 
-# Spoilers
+# 👀 Spoilers
 ## OpenSCAD
 <details><summary>👀 script to extrude a DXF (click to show)</summary>
 
