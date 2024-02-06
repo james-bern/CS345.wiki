@@ -54,10 +54,7 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD.
 
 # 📚 Notes
 
-## Videos
-```diff
-- TODO: draw, extrude, and print Pac-Man in lecture (and post video)
-```
+## [Video](https://williams.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22a4b93f3e-8524-4990-a468-b10e01124816%22)
 
 ## Calipers
 * You can use a caliper 3 different ways (outside, inside, depth.)
