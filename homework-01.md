@@ -50,7 +50,7 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD.
     NOTE: I designed this in LAYOUT and recommend you try doing the same 🙂👍
   * 1x visually-pleasing fractal art object of your own creation ✨🙂
 
-## [🎥 Video](https://williams.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22a4b93f3e-8524-4990-a468-b10e01124816%22)
+# [🎥 Video](https://williams.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22a4b93f3e-8524-4990-a468-b10e01124816%22)
 
 # 📚 Notes
 
