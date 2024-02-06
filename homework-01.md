@@ -1,5 +1,3 @@
-![image](https://github.com/james-bern/CS345/assets/5091875/7d8b0c3a-fc9c-4b7a-8e5f-d09eb0c5570b)
-
 <img width="300" alt="image" src="https://github.com/james-bern/CS345/assets/5091875/c3453a7f-8ad3-4e54-a410-4e3bff61d734">
 
 # Hello
@@ -49,7 +47,7 @@ Finally, we'll take our first steps from 2D -> 3D in OpenSCAD.
 * **A+ Level**:
   * Everything from all previous levels.
   * 1x Cantor Dust castle exactly like mine
-    NOTE: I designed this in LAYOUT and recommend you do the same 🙂👍
+    NOTE: I designed this in LAYOUT and recommend you try doing the same 🙂👍
   * 1x visually-pleasing fractal art object of your own creation ✨🙂
 
 
