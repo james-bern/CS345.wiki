@@ -1,5 +1,10 @@
 <img width="300" alt="image" src="https://github.com/james-bern/CS345/assets/5091875/c3453a7f-8ad3-4e54-a410-4e3bff61d734">
 
+# Installing LAYOUT
+* (if on Mac) [install Parallels](https://www.parallels.com/)
+* [install LAYOUT](https://www.omax.com/libraries/omax/download/)
+
+
 # Hello
 
 Let us experience the only good piece of software ever written, LAYOUT! 💖
