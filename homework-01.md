@@ -2,6 +2,7 @@
 
 # Installing LAYOUT
 * (if on Mac) [install Parallels](https://www.parallels.com/)
+  * make sure to [Optimize Parallels for Games](https://download.parallels.com/desktop/v10/docs/en_US/Parallels%20Desktop%20User's%20Guide/37831.htm)
 * [install LAYOUT](https://www.omax.com/libraries/omax/download/)
 
 
