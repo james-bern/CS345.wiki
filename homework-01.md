@@ -4,8 +4,12 @@
 * (if on Mac) [install Parallels](https://www.parallels.com/)
   * make sure to [Optimize Parallels for Games](https://download.parallels.com/desktop/v10/docs/en_US/Parallels%20Desktop%20User's%20Guide/37831.htm)
 * [install LAYOUT](https://www.omax.com/libraries/omax/download/) into Windows
-  * Make sure to extract the installer first
-  * do NOT pick "install as a machine tool"
+  * Make sure to extract the installer first (Extract All)
+  * Configure as offline PC
+  * Do not send data back
+  * Finish install
+  * Run LAYOUT
+  * (in the top ribbon `View` -> `Enter Coherence`)
 
 # Hello
 
