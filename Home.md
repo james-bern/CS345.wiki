@@ -24,20 +24,20 @@
 |      | MECHANICAL                                                                                                                               |                  |                |
 |  0   | [DXF filetype, STL filetype, (Pac-Man screesnshot, pyramid/house screenshot)                                                     ](homework-00) |                  |                |
 |  1   | [callipers, dimensioned drawings, LAYOUT, OpenSCAD, Conversation, basic 3D-printing (pyramid/house, plastic puzzle pieces, names, jig, castle)](homework-01) |    Feb  6        |      8         |
-|  2   | [screwdriver, pliers, screws, nuts, 3D-printing with supports and assembly (closed boxes, castor, Lithophane)                    ](HW02) |        13        |     15         |
-|  3   | [sandpaper, file, tap, standoffs, basic/advanced waterjet, tapping (open boxes, metal puzzle pieces)                             ](HW03) |        20        |     22         |
-|  4   | [Solidworks (sketches--dimensions, relations, assembly--relations) (hybrid box, Servo Car w castor)                              ](HW04) |        27        |     29         |
-|  5   | [???                                                                                                                             ](HW05) |    Mar  5        |      7         |
-|  6   | [breadboard, protoboard, through-hole soldering, basic KiCad (LED circuit, LED circuit, order boards!)                           ](HW06) |        12        |     14         |
+|  2   | [screwdriver, pliers, screws, nuts, 3D-printing with supports and assembly (closed boxes, castor, Lithophane)                    ](homework-02) |        13        |     15         |
+|  3   | [sandpaper, file, tap, standoffs, basic/advanced waterjet, tapping (open boxes, metal puzzle pieces)                             ](homework-03) |        20        |     22         |
+|  4   | [Solidworks (sketches--dimensions, relations, assembly--relations) (hybrid box, Servo Car w castor)                              ](homework-04) |        27        |     29         |
+|  5   | [???                                                                                                                             ](homework-05) |    Mar  5        |      7         |
+|  6   | [breadboard, protoboard, through-hole soldering, basic KiCad (LED circuit, LED circuit, order boards!)                           ](homework-06) |        12        |     14         |
 |  7   |                                                                                                                                          |        🌞        |     🌞         |
 |  8   |                                                                                                                                          |        🌞        |     🌞         |
-|  9   | [surface-mount soldering, LAYOUT->KiCAD, Arduino (LED-circuit, light-up lithophane)                                              ](HW09) |         6        |      8         |
-| 10   | [breadboard, protoboard, through-hole soldering, basic KiCad (LED circuit, LED circuit)                                          ](HW10) |    Apr  2        |      4         |
-| 11   | [                                                                                                                                ](HW11) |         9        |     📚         |
-| 12   | [Project Proposal                                                                                                                ](HW12) |        16        |     18         |
-| 13   | [Final Project                                                                                                                   ](HW13) |        23        |     25         |
-| 14   | [                                                                                                                                ](HW14) |        30        | May  2         |
-| 15   | [                                                                                                                                ](HW15) |         7        |    👻9         |
+|  9   | [surface-mount soldering, LAYOUT->KiCAD, Arduino (LED-circuit, light-up lithophane)                                              ](homework-09) |         6        |      8         |
+| 10   | [breadboard, protoboard, through-hole soldering, basic KiCad (LED circuit, LED circuit)                                          ](homework-10) |    Apr  2        |      4         |
+| 11   | [                                                                                                                                ](homework-11) |         9        |     📚         |
+| 12   | [Project Proposal                                                                                                                ](homework-12) |        16        |     18         |
+| 13   | [Final Project                                                                                                                   ](homework-13) |        23        |     25         |
+| 14   | [                                                                                                                                ](homework-14) |        30        | May  2         |
+| 15   | [                                                                                                                                ](homework-15) |         7        |    👻9         |
 
 * 👨‍🏫 Lecture
 * 🧙 Tutorial (bring laptop)
