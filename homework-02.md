@@ -38,7 +38,7 @@ There are going to be a lot of ways to make a revolute joint (pin joint) with th
 * Screw rotating rotating freely in plastic hole (some sort of [jam nut](https://en.wikipedia.org/wiki/Jam_nut) approach can serve as the "cap" but still permit free rotation about the pin (screw). (You don't want to bolt the bars together, or they won't be able to spin.)
 
 # 👀 Spoilers
-<details><summary>Hole Chart and Misc. General-Purpose Dimensions</summary>
+<details><summary>Jim's General-Purpose Dimensions</summary>
 * M3 screws
   * tap drill: 2.5mm
   * through-hole: 3.4mm
