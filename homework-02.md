@@ -17,8 +17,9 @@ We will also continue our exploration of the process of going from a 2D sketch t
       * NOTE: no fasteners should extend outside of the 50x50x20mm
     * NOTE: this box will require support!--be sure to `Prepare` -> `Support` -> `Enable support` in Bambu Studio
     * NOTE: match the overall assembled dimensions (specified up) as closely as possible
-    * NTOE: match other dimenions approximately (shoud look fairly similar)
+    * NOTE: match other dimensions approximately (should look fairly similar)
     * NOTE: do NOT measure my boxes (you may measure the screws and nuts)
+    * NOTE: make sure you assemble all 4 screws into all your boxes (even if my boxes don't have all their screws)
   * 1x lithophane of not-Jeannie
     * NOTE: you must create this "from scratch" in code (do NOT use a lithophane generator from Google)
     * NOTE: you may use whatever programming language you like (hints are below)
