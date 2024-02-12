@@ -2,13 +2,22 @@
 
 # Hello
 
-*Fasten* your seatbelts... This week, we're learning about fasteners. 💖
+*Fasten* your seatbelts... This week, we're learning about fasteners (screws and nuts). 💖
 
 We will also continue our exploration of the process of going from a 2D sketch to a 3D triangle mesh.
 
 # Spec
 * **A- Level**
-  * 1x 
+  * 3x assembled boxes in not-black
+    * 1x 20x40x40mm box using long screws and exposed nuts
+      * NOTE: you'll need to hold the nuts with pliers (end of wire strippers is fine) as you tighten the screws
+    * 1x 30x40x40mm box using self-tapped screws
+      * NOTE: one can by special "self-tapping" screws, but we don't have any; the machine screws I gave you will work just fine 🙂👍
+    * 1x 40x40x40mm box using captive nuts and counterbored screws
+      * NOTE: no fasteners should extend outside of the 50x50x20mm
+    * NOTE: match the overall assembled dimensions (specified up) as closely as possible
+    * NTOE: match other dimenions approximately (shoud look fairly similar)
+    * NOTE: do NOT measure my boxes (you may measure the screws and nuts)
 
 # 📚 Notes
 
