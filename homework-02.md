@@ -33,8 +33,8 @@ We will also continue our exploration of the process of going from a 2D sketch t
 # ✨🦄 Hints
 ## Lithophane
 ## Pantograph
-There are going to be a lot of ways to make a revolute joint (pin joint) with the tools we have. None are amazing (the correct solution is to use a bearing, which we don't have yet). Here are some ideas
-* Plastic cylinder rotating freely in plastic hole. In order to keep it from falling out, you can make the pin out of two pieces that you screw together so it has "caps," and looks kind of like an I from the side.
+There are going to be a lot of ways to make a revolute joint (pin joint) with the tools we have. None are amazing (a correct solution is to use rotary bearing, which we don't have yet). Nevertheless, here are some ideas:
+* Plastic cylinder rotating freely in plastic hole. In order to keep it from falling out, you can make the pin out of two pieces that you screw together so it has "caps," and looks kind of like an I from the side. Big cylinder is probably better.
 * Screw rotating rotating freely in plastic hole (some sort of [jam nut](https://en.wikipedia.org/wiki/Jam_nut) approach can serve as the "cap" but still permit free rotation about the pin (screw). (You don't want to bolt the links together, or they won't be able to spin.)
 
 # 👀 Spoilers
