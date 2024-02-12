@@ -7,7 +7,7 @@
 We will also continue our exploration of the process of going from a 2D sketch to a 3D triangle mesh.
 
 # Spec
-* **A- Level**
+* **A-**
   * 3x assembled boxes in not-black
     * 1x 20x40x40mm box using long screws and exposed nuts
       * NOTE: you'll need to hold the nuts with pliers (end of wire strippers is fine) as you tighten the screws
@@ -20,19 +20,25 @@ We will also continue our exploration of the process of going from a 2D sketch t
     * NOTE: match other dimensions approximately (should look fairly similar)
     * NOTE: do NOT measure my boxes (you may measure the screws and nuts)
     * NOTE: make sure you assemble all 4 screws into all your boxes (even if my boxes don't have all their screws)
-  * 1x lithophane of not-Jeannie
-    * NOTE: you must create this "from scratch" in code (do NOT use a lithophane generator from Google)
-    * NOTE: you may use whatever programming language you like (hints are below)
-
-# 📚 Notes
+* **A**
+  * Choose 1
+    * 1x lithophane of not-Jeannie
+      * NOTE: you must create this "from scratch" in code (do NOT use a lithophane generator from Google)
+      * NOTE: you may use whatever programming language you like (hints are below)
+    * 1x 1:4 scale [pantograph](https://en.wikipedia.org/wiki/Pantograph)
+      * NOTE: it must work, though doesn't have to work perfectly (i will use it to draw a heart)
+* **A+**
+  * Do both of the above
 
 # ✨🦄 Hints
-
-## TODO
+## Lithophane
+## Pantograph
+There are going to be a lot of ways to make a revolute joint (pin joint) with the tools we have. None are amazing (the correct solution is to use a bearing, which we don't have yet). Here are some ideas
+* Plastic cylinder rotating freely in plastic hole. In order to keep it from falling out, you can make the pin out of two pieces that you screw together so it has "caps," and looks kind of like an I from the side.
+* Screw rotating rotating freely in plastic hole (some sort of [jam nut](https://en.wikipedia.org/wiki/Jam_nut) approach can serve as the "cap" but still permit free rotation about the pin (screw). (You don't want to bolt the bars together, or they won't be able to spin.)
 
 # 👀 Spoilers
-<details><summary>Cheatsheet</summary>
-
+<details><summary>Hole Chart and Misc. General-Purpose Dimensions</summary>
 * M3 screws
   * tap drill: 2.5mm
   * through-hole: 3.4mm
@@ -40,5 +46,4 @@ We will also continue our exploration of the process of going from a 2D sketch t
 
 * PLA
  * min wall thickness: 2.0mm
-
 </details>
