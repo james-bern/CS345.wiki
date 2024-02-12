@@ -12,7 +12,7 @@ We will also continue our exploration of the process of going from a 2D sketch t
     * 1x 20x40x40mm box using long screws and exposed nuts
       * NOTE: you'll need to hold the nuts with pliers (end of wire strippers is fine) as you tighten the screws
     * 1x 30x40x40mm box using self-tapped screws
-      * NOTE: one can by special "self-tapping" screws, but we don't have any; the machine screws I gave you will work just fine 🙂👍
+      * NOTE: one can by special "self-tapping" screws, but we don't have any; the machine screws I gave you can work just fine 🙂👍
     * 1x 40x40x40mm box using captive nuts and counterbored screws
       * NOTE: no fasteners should extend outside of the 50x50x20mm
     * NOTE: this box will require support!--be sure to `Prepare` -> `Support` -> `Enable support` in Bambu Studio
