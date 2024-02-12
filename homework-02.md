@@ -42,7 +42,7 @@ There are going to be a lot of ways to make a revolute joint (pin joint) with th
 
 * M3 screws
   * tap drill: 2.5mm
-  * through-hole: 3.4mm
+  * through-hole: 3.5mm
   * through-hole for head of socket head cap screw: 6mm
 
 * PLA
