@@ -32,10 +32,28 @@ We will also continue our exploration of the process of going from a 2D sketch t
 
 # ✨🦄 Hints
 ## Lithophane
+First, make sure you understand the rules for a triangle mesh (review the hw00 writeup very carefully).
+* All triangles need to be facing the right way (out).
+* Triangle corners can only touch other corners (NOT the middles of edges.)
+* ...
+
+Next, make sure you have a triangle mesh visualizer you really like (I recommend my new and improved **viewer**, formerly dxfviewer, which can now also visualize STL's, and draws the backs of triangles in red).
+
+Next, get ready to write a bunch of for loops
+
+The name of the game is incremental development (break the problem down into a bunch of simple steps).
+* First make just a single triangle.
+* Then a square.
+* Then a grid.
+* Then a height field.
+* Then a height field based on a picture.
+* Then add the sides (probably one side at a time).
+* Then add the back.
+
 ## Pantograph
 There are going to be a lot of ways to make a revolute joint (pin joint) with the tools we have. None are amazing (a correct solution is to use rotary bearing, which we don't have yet). Nevertheless, here are some ideas:
 * Plastic cylinder rotating freely in plastic hole. In order to keep it from falling out, you can make the pin out of two pieces that you screw together so it has "caps," and looks kind of like an I from the side. Big cylinder is probably better.
-* Screw rotating rotating freely in plastic hole (some sort of [jam nut](https://en.wikipedia.org/wiki/Jam_nut) approach can serve as the "cap" but still permit free rotation about the pin (screw). (You don't want to bolt the links together, or they won't be able to spin.)
+* (This approach feels sus, but I bet it sort of works.) Screw rotating freely in plastic hole (some sort of [jam nut](https://en.wikipedia.org/wiki/Jam_nut) approach can serve as the "cap" but still permit free rotation about the pin (screw). (You don't want to bolt the links together, or they won't be able to spin.)
 
 # 👀 Spoilers
 <details><summary>Jim's General-Purpose Dimensions</summary>
@@ -47,4 +65,9 @@ There are going to be a lot of ways to make a revolute joint (pin joint) with th
 
 * PLA
  * min wall thickness: 2.0mm
+</details>
+
+<details><summary>Jim's Jeannie Mesh</summary>
+
+TODO
 </details>
