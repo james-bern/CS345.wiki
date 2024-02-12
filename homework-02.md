@@ -39,6 +39,7 @@ There are going to be a lot of ways to make a revolute joint (pin joint) with th
 
 # 👀 Spoilers
 <details><summary>Jim's General-Purpose Dimensions</summary>
+
 * M3 screws
   * tap drill: 2.5mm
   * through-hole: 3.4mm
