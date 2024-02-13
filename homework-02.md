@@ -15,7 +15,9 @@ We will also continue our exploration of the process of going from a 2D sketch t
       * NOTE: one can by special "self-tapping" screws, but we don't have any; the machine screws I gave you can work just fine 🙂👍
     * 1x 40x40x40mm box using captive nuts and counterbored screws
       * NOTE: no fasteners should extend outside of the 50x50x20mm
-    * NOTE: this box will require support!--be sure to `Prepare` -> `Support` -> `Enable support` in Bambu Studio or it's gonna sag and make a horrid mess
+    * NOTE: this box will require support!--be sure to `Prepare` -> `Support` -> `Support` -> `Enable support` in Bambu Studio or it's gonna sag and make a horrid mess
+    * NOTE: you will want to add a brim to these parts (`Prepare` -> `Bed Adhesion` -> `Brim type` -> `Outer brim only`)
+    * NOTE: you will want to turn the aux fan off (`Prepare` -> `Bambu PLA Basic` -> `✏️` -> `Cooling` -> `Auxiliary part cooling fan` -> `Fan speed` -> `0%`)
     * NOTE: match the overall assembled dimensions (specified up) as closely as possible
     * NOTE: match other dimensions approximately (should look fairly similar)
     * NOTE: do NOT measure my boxes (you may measure the screws and nuts)
