@@ -65,7 +65,7 @@ There are probably a lot of ways to make a revolute joint (pin joint) with the t
   * through-hole: 3.4mm
   * clearance for head of socket head cap screw: 6mm
 
-* M3 hex nut in PLA -- exact dimensions of nut
+* M3 hex nut captive in PLA -- exact width of nut (height maybe a little deeper)
 
 * PLA
   * min wall thickness: 2.0mm
