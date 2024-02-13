@@ -39,7 +39,7 @@ First, make sure you understand the rules for a triangle mesh (review the hw00 w
 * Triangle corners can only touch other corners (NOT the middles of edges.)
 * ...
 
-Next, make sure you have a triangle mesh visualizer you really like (I recommend my new and improved **viewer**, formerly dxfviewer, which can now also visualize STL's, and draws the backs of triangles in red).
+Next, make sure you have a triangle mesh visualizer you really like (I recommend my new and improved **[viewer](https://github.com/james-bern/CS345)**, formerly dxfviewer, which can now also visualize STL's, and draws the backs of triangles in red).
 
 Next, get ready to write a bunch of for loops
 
