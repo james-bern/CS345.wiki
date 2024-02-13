@@ -69,6 +69,7 @@ There are probably a lot of ways to make a revolute joint (pin joint) with the t
 
 * PLA
  * min wall thickness: 2.0mm
+ * offset for slip fit 0.1mm
 </details>
 
 <details><summary>Jim's Jeannie Mesh</summary>
