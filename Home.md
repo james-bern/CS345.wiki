@@ -27,7 +27,7 @@
 |  2   | [screwdriver, pliers, screws, nuts, 3D-printing with supports, basic assembly, basic procedular generation (boxes, Lithophane, pantograph)                    ](homework-02) |        13        |     15         |
 |  3   | [sandpaper, file, tap, standoffs, basic/advanced waterjet, tapping (open boxes, metal puzzle pieces)                             ](homework-03) |        20        |     22         |
 |  4   | [Solidworks (sketches--dimensions, relations, assembly--relations) (hybrid box, Servo Car w castor)                              ](homework-04) |        27        |     29         |
-|  5   | [???                                                                                                                             ](homework-05) |    Mar  5        |      7         |
+|  5   | [???                                                                                                                             ](homework-05) |    Mar  5        |      🖼️7         |
 |  6   | [breadboard, protoboard, through-hole soldering, basic KiCad (LED circuit, LED circuit, order boards!)                           ](homework-06) |        12        |     14         |
 |  7   |                                                                                                                                          |        🌞        |     🌞         |
 |  8   |                                                                                                                                          |        🌞        |     🌞         |
