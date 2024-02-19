@@ -3,8 +3,9 @@
 <img width="512" src="https://github.com/james-bern/CS345/assets/5091875/d22d5597-f33b-40e3-94fc-ab0271f24ccc">
 
 # Hello
-
 This will be a lighter week, where we'll learn to how to model parts and assemblies in SolidWorks.
+
+# Video
 
 # Spec
 * **A-**
