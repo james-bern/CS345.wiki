@@ -25,7 +25,7 @@
 |  0   | [DXF filetype, STL filetype, (Pac-Man screesnshot, pyramid/house screenshot)                                                     ](homework-00) |                  |                |
 |  1   | [callipers, dimensioned drawings, LAYOUT, OpenSCAD, Conversation, basic 3D-printing (pyramid/house, plastic puzzle pieces, names, jig, castle)](homework-01) |    Feb  6        |      8         |
 |  2   | [screwdriver, pliers, screws, nuts, 3D-printing with supports, basic assembly, basic procedular generation (boxes, Lithophane, pantograph)                    ](homework-02) |        13        |     15         |
-|  3   | [Solidworks (sketches--dimensions, relations, assembly--relations) (hybrid box, Servo Car w castor)](homework-03) |        20        |     22         |
+|  3   | [Solidworks (sketches--dimensions, relations, assembly--relations) (more boxes)](homework-03) |        20        |     22         |
 |  4   | [sandpaper, file, tap, standoffs, basic/advanced waterjet, tapping (open boxes, metal puzzle pieces)    ](homework-04) |        27        |     29         |
 |  5   | [???                                                                                                                             ](homework-05) |    Mar  5        |      🖼️7         |
 |  6   | [breadboard, protoboard, through-hole soldering, basic KiCad (LED circuit, LED circuit, order boards!)                           ](homework-06) |        12        |     14         |
