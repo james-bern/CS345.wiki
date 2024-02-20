@@ -1,11 +1,11 @@
-![image](https://github.com/james-bern/CS345/assets/5091875/19699746-74fe-46ec-99b6-5c8e7b537698)
-
-<img width="512" src="https://github.com/james-bern/CS345/assets/5091875/d22d5597-f33b-40e3-94fc-ab0271f24ccc">
+<img width="300" src="https://github.com/james-bern/CS345/assets/5091875/5664fc6b-2d12-49e8-be54-d17bc28b8120">
 
 # Hello
-This will be a lighter week, where we'll learn to how to model parts and assemblies in SolidWorks.
+Let's learn to use SolidWorks; this will be a lighter week. 🙂👍
 
-# Video
+SolidWorks is a much more complicated program than LAYOUT + Conversation. It's quite cool, though learning it can be quite frustrating. (If it helps, SolidWorks is actually a fairly simple CAD program when compared to, for example, CATIA.)
+
+I have a [video](https://williams.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=15188c6f-e91e-4fb2-b3ea-b11b01572a10) posted. There are also good [tutorials](https://www.youtube.com/watch?v=Ulttc_2p4DY) on youtube.
 
 # Spec
 * **A-**
