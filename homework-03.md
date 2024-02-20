@@ -5,7 +5,7 @@ Let's learn to use SolidWorks; this will be a lighter week. 🙂👍
 
 SolidWorks is a much more complicated program than LAYOUT + Conversation. It's quite cool, though learning it can be quite frustrating. (If it helps, SolidWorks is actually a fairly simple CAD program when compared to, for example, CATIA.)
 
-I have a [video](https://williams.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=15188c6f-e91e-4fb2-b3ea-b11b01572a10) posted. There are also good [tutorials](https://www.youtube.com/watch?v=Ulttc_2p4DY) on youtube.
+I made a (mostly coherent) [video](https://williams.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=15188c6f-e91e-4fb2-b3ea-b11b01572a10). There are also good [tutorials](https://www.youtube.com/watch?v=Ulttc_2p4DY) on youtube.
 
 # Spec
 * **A-**
