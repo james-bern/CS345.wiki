@@ -7,7 +7,7 @@
 Today we're going to start learning about electronics. 🙂👍
 
 # README
-
+You especially must wear eye protection in lab this week. Glasses over the eyeballs, not popped up on your forehead. Your eyeballs will thank me later. 🙂👍
 
 # Spec
 * **A-**
