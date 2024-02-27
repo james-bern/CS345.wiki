@@ -1,8 +1,5 @@
 <img height="128" src="https://github.com/james-bern/CS345/assets/5091875/88a299dd-51cb-42a0-b54a-da7e4ba6136b">
 
-<img height="128" src="https://github.com/james-bern/CS345/assets/5091875/3b2bb749-dd14-4096-b427-e7c2b5e6c97c">
-
-
 # Hello
 Today we're going to start learning about electronics. 🙂👍
 
