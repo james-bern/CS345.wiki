@@ -19,7 +19,7 @@ Today we're going to start learning about electronics. 🙂👍
   * TODO: protoboard
   * TODO: kicad 7 tut and oshpark upload
 * **A**
-  * TODO: custom outline
-  * TODO: custom silkscreen
+  * TODO: custom outline (Edge.Cuts) from LAYOUT
+  * TODO: custom silkscreen from MS Paint
 * **A+**
   * 
