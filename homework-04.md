@@ -24,3 +24,4 @@ Today we're going to start learning about electronics. 🙂👍
     * NOTE: Your mounting holes should be **plated**. See here: https://forum.kicad.info/t/create-a-mounting-hole/6737/2
   * 1x Add a custom logo (Silkscreen) to your board using an image you drew in Microsoft Paint or similar (you can also use a photo, like I did of Jeannie).
   * 2x Solder wires and apply heat shrink to your own switches.
+    * NOTE: Ask Jim about how to do this before you start. I need to train you on the hot air station.
