@@ -13,8 +13,10 @@ Today we're going to start learning about electronics. 🙂👍
   * (not submitted) Clear out your shelf a bit (leave the homeworks, but feel free to throw away scrap)
   * (not submitted) Verify the continuity of your switch (off vs. on) with your multimeter
   * (not submitted) 1x [LED circuit](https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-led-series-resistor) on a breadboard
+    * NOTE: Please include a switch
     * NOTE: You will take this apart after you get it working, but please do not skip this step.
   * 1x LED circuit on a protoboard
+    * NOTE: Please include a switch
   * 2x printed out screenshots (1x top, 1x bottom) of 3D viewer of your board from the [KiCad 7.0 tutorial](https://docs.kicad.org/7.0/en/getting_started_in_kicad/getting_started_in_kicad.html)
     * NOTE: Don't forget to silkscreen your names.
 * **A+**
