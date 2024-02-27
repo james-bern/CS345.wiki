@@ -18,7 +18,9 @@ Today we're going to start learning about electronics. 🙂👍
   * 2x printed out screenshots (1x top, 1x bottom) of 3D viewer of your board from the [KiCad 7.0 tutorial](https://docs.kicad.org/7.0/en/getting_started_in_kicad/getting_started_in_kicad.html)
     * NOTE: Don't forget to silkscreen your names.
 * **A+**
-  * 1x Add a custom outline (Edge.Cuts) to your board using a dxf you made in LAYOUT. Include mounting holes for M3 screws. Ideally these should be
-    * NOTE: Your mounting holes should be plated. See here: https://forum.kicad.info/t/create-a-mounting-hole/6737/2
+  * 1x Add a custom outline (Edge.Cuts) to your board using a dxf you made in LAYOUT. Include mounting holes for M3 screws. 
+    * NOTE: The board outline should be no larger than 50mm x 50mm. Your hole pattern should be something reasonable, like a 45mm x 45mm square.
+    * NOTE: Don't forget to use fillets!
+    * NOTE: Your mounting holes should be **plated**. See here: https://forum.kicad.info/t/create-a-mounting-hole/6737/2
   * 1x Add a custom logo (Silkscreen) to your board using an image you drew in Microsoft Paint or similar (you can also use a photo, like I did of Jeannie).
   * 2x Solder wires and apply heat shrink to your own switches.
