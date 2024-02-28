@@ -20,7 +20,7 @@ Today we're going to start learning about electronics. 🙂👍
   * 2x printed out screenshots (1x top, 1x bottom) of 3D viewer of your board from the [KiCad 7.0 tutorial](https://docs.kicad.org/7.0/en/getting_started_in_kicad/getting_started_in_kicad.html)
     * NOTE: Don't forget to silkscreen your names.
 * **A+**
-  * 1x Add a custom outline (Edge.Cuts) to your board using a dxf you made in LAYOUT. Include mounting holes for M3 screws. 
+  * 1x Add a custom outline (Edge.Cuts) to your board using a dxf you made in LAYOUT. Include mounting holes for M3 screws (NOTE: You can create the mounting holes themselves in KiCad, instead of LAYOUT, if easier.)
     * NOTE: Imagine the board is the lid of one of the little boxes we've been making 🙂👍
     * NOTE: The board outline should be no larger than 50mm x 50mm. Your hole pattern should be something reasonable, like a 45mm x 45mm square.
     * NOTE: Don't forget to use fillets!
