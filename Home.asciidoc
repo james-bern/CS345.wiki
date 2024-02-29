@@ -19,6 +19,7 @@
     * Lab Section 04 is from 2:30 - 4 pm.
 
 <!-- |  4   | [arbor press, deburring tool, reamer, bearings, shafts/shoulder bolts (fidget spinner, Pantograph)                               ](HW04) |        27        |     29         | -->
+
 | Week | Homework                                                                                                                                 | 🧙👩‍🔬 tue | 👨‍🏫 thu |
 | :--: | :--                                                                                                                                      |  --:             |  --:           | 
 |      | MECHANICAL                                                                                                                               |                  |                |
