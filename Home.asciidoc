@@ -20,7 +20,7 @@
 
 <!-- |  4   | [arbor press, deburring tool, reamer, bearings, shafts/shoulder bolts (fidget spinner, Pantograph)                               ](HW04) |        27        |     29         | -->
 
-| Week | Homework                                                                                                                                 | 🧙👩‍🔬 tue | 👨‍🏫 thu |
+| Week | Homework                                                                                                            | 🧙👩‍🔬 tue | 👨‍🏫 thu |
 | :--: | :--                                                                                                                                      |  --:             |  --:           | 
 |      | MECHANICAL                                                                                                                               |                  |                |
 |  0   | [DXF filetype, STL filetype, (Pac-Man screesnshot, pyramid/house screenshot)                                                     ](homework-00) |                  |                |
