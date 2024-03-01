@@ -30,3 +30,4 @@ Today we're going to start learning about electronics. 🙂👍
     * NOTE: Ask Jim about how to do this before you start. I need to train you on the hot air station.
 * **A++**
   * 1x Model the switch in Solidworks, export as STEP, and add to KiCad so you can see it in the 3D view :)
+  * (Can also be done next week; or whenever) Design a carrier board for this arduino metro mini https://www.adafruit.com/product/2590 that has an LED on it or something similar :)
