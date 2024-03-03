@@ -13,4 +13,6 @@ Today you will start working on your mid-semester project. 🙂👍
 * **A-**
   * (not submitted) get each sensor and actuator working independently (write and save a little arduino script that can talk to all of them)
 * **A**
+  * Draw a design for a robotic desktop pet.
+  * Prototype the pet (you don't have to finish it all this week; you can also work on it next week.)
 * **A+**
