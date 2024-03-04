@@ -22,7 +22,7 @@ Today we're going to start learning about electronics. 🙂👍
 * **A+**
   * 1x Add a custom outline (Edge.Cuts) to your board using a dxf you made in LAYOUT. Include mounting holes for M3 screws (NOTE: You can create the mounting holes themselves in KiCad, instead of LAYOUT, if easier.)
     * NOTE: Imagine the board is the lid of one of the little boxes we've been making 🙂👍
-    * NOTE: The board outline should be no larger than 50mm x 50mm. Your hole pattern should be something reasonable, like a 45mm x 45mm square.
+    * NOTE: The board outline should be no larger than 50mm x 50mm. Your hole pattern should be something reasonable, like a 40mm x 40mm square.
     * NOTE: Don't forget to use fillets!
     * NOTE: Your mounting holes should be **plated**. See here: https://forum.kicad.info/t/create-a-mounting-hole/6737/2
   * 1x Add a custom logo (Silkscreen) to your board using an image you drew in Microsoft Paint or similar (you can also use a photo, like I did of Jeannie).
