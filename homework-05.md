@@ -5,7 +5,7 @@ Today you will start working on your mid-semester project. 🙂👍
 This homework will last 2+ weeks (next week you will also have some other stuff to do, so probably don't put this week's work off.)
 
 # README
-* ⚠️ Warning: Do not "short" (accidentally connect) the metal pads and pins on these little boards. Best bet is to either solder on header and plug into a breadboard and/or to cover the back with electrical tape.
+* ⚠️ Do not "short" (accidentally connect) the metal pads and pins on these little boards. Best bet is to either solder on header and plug into a breadboard and/or to cover the back with electrical tape.
 * [Adafruit Metro Mini](https://learn.adafruit.com/adafruit-metro-mini?view=all)
 * We will use an [i2c bus](https://learn.adafruit.com/working-with-i2c-devices?view=all).
 * We will use [Stemma QT (qwiic)](https://learn.adafruit.com/introducing-adafruit-stemma-qt?view=all) connectors.
@@ -15,7 +15,7 @@ This homework will last 2+ weeks (next week you will also have some other stuff 
 # Spec
 * **A-**
   * (Not Submitted) Before soldering anything, verify you can connect to the dev board and upload & run the Arduino Blink program.
-  * (Not Submitted) ⚠️Disconnect the dev board from USB-C before soldering!
+  * (Not Submitted) ⚠️ Disconnect the dev board from USB-C before soldering!
   * (Not Submitted) Solder male header to the dev board and plug into your breadboard (make sure is "straddles the ravine").
   * (Not Submitted) Get a button working to turn on the built-in LED.
   * (Not Submitted) Get a button working to turn on an external LED.
