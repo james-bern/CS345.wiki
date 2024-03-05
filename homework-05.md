@@ -25,6 +25,7 @@ This homework will last 2+ weeks (next week you will also have some other stuff 
   * (Not Submitted) Get the knob working (it also has a RGB led 🙂)
     * https://www.adafruit.com/product/4991
   * (Not Submitted) Get the IR remote control & receiver working.
+    * (Optional) Look at the output of the remote when you press the buttons using the front-facing camera of a smart phone.
   * (Not Submitted) Get the big continuous rotation servo working.
   * Draw up a design for a robotic desktop pet.
   * Prototype any sort of robotic pet.
