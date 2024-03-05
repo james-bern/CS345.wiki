@@ -15,6 +15,7 @@ This homework will last 2+ weeks (next week you will also have some other stuff 
 # Spec
 * **A-**
   * (Not Submitted) Before soldering anything, verify you can connect to the dev board and upload & run the Arduino Blink program.
+    * You may need to select `Tools` -> `Port` -> `COM ??`.
   * (Not Submitted) ⚠️ Disconnect the dev board from USB-C before soldering!
   * (Not Submitted) Solder male header to the dev board and plug into your breadboard (make sure is "straddles the ravine").
   * (Not Submitted) Get a button working to turn on the built-in LED.
