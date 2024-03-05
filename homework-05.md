@@ -2,6 +2,7 @@
 
 # Hello
 Today you will start working on your mid-semester project. 🙂👍
+This homework will last 2+ weeks (next week you will also have some other stuff to do, so probably don't put this week's work off.)
 
 # README
 * ⚠️ Warning: Do not "short" (accidentally connect) the metal pads and pins on these little boards. Best bet is to either solder on header and plug into a breadboard and/or to cover the back with electrical tape.
