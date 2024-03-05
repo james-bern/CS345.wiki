@@ -9,8 +9,7 @@ This homework will last 2+ weeks (next week you will also have some other stuff 
 * [Adafruit Metro Mini](https://learn.adafruit.com/adafruit-metro-mini?view=all)
 * We will use an [i2c bus](https://learn.adafruit.com/working-with-i2c-devices?view=all).
 * We will use [Stemma QT (qwiic)](https://learn.adafruit.com/introducing-adafruit-stemma-qt?view=all) connectors.
-* How to [wire a servo to an Arduino](https://arduino.stackexchange.com/a/21209) with external power.
-  * [More details.](https://forum.arduino.cc/t/common-ground-and-why-you-need-one/626215)
+
 
 # Spec
 * **A-**
@@ -26,8 +25,11 @@ This homework will last 2+ weeks (next week you will also have some other stuff 
   * (Not Submitted) Get the knob working (it also has a RGB led 🙂)
     * https://www.adafruit.com/product/4991
   * (Not Submitted) Get the IR remote control & receiver working.
+    * https://learn.adafruit.com/ir-sensor?view=all
     * (Optional) Look at the output of the remote when you press the buttons using the front-facing camera of a smart phone.
   * (Not Submitted) Get the big continuous rotation servo working.
+    * How to [wire a servo to an Arduino](https://arduino.stackexchange.com/a/21209) with external power.
+      * [More details.](https://forum.arduino.cc/t/common-ground-and-why-you-need-one/626215)
   * Draw up a design for a robotic desktop pet.
   * Prototype any sort of robotic pet.
 * **A**
