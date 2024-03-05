@@ -20,7 +20,9 @@ This homework will last 2+ weeks (next week you will also have some other stuff 
   * (Not Submitted) Get a button working to turn on the built-in LED.
   * (Not Submitted) Get a button working to turn on an external LED.
   * (Not Submitted) Get the screen working.
+    * https://www.adafruit.com/product/938
   * (Not Submitted) Get the knob working (it also has a RGB led 🙂)
+    * https://www.adafruit.com/product/4991
   * (Not Submitted) Get the IR remote control & receiver working.
   * (Not Submitted) Get the big continuous rotation servo working.
   * Draw up a design for a robotic desktop pet.
