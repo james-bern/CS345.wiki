@@ -4,6 +4,7 @@
 Today you will start working on your mid-semester project. 🙂👍
 
 # README
+* ⚠️ Warning: Do not "short" (accidentally connect) the metal pads and pins on these little boards. Best bet is to either solder on header and plug into a breadboard and/or to cover the back with electrical tape.
 * We will use an [i2c](https://learn.adafruit.com/working-with-i2c-devices?view=all) bus.
 * We will use [Stemma QT (qwiic)](https://learn.adafruit.com/introducing-adafruit-stemma-qt?view=all) connectors.
 * How to [wire a servo to an Arduino](https://arduino.stackexchange.com/a/21209) with external power.
@@ -11,8 +12,18 @@ Today you will start working on your mid-semester project. 🙂👍
 
 # Spec
 * **A-**
-  * (not submitted) get each sensor and actuator working independently (write and save a little arduino script that can talk to all of them)
+  * (Not Submitted) Solder male header to the dev board and plug into your breadboard (make sure is "straddles the ravine").
+  * (Not Submitted) Get a button working to turn on the built-in LED.
+  * (Not Submitted) Get a button working to turn on an external LED.
+  * (Not Submitted) Get the screen working.
+  * (Not Submitted) Get the knob working (it also has a RGB led 🙂)
+  * (Not Submitted) Get the IR remote control & receiver working.
+  * (Not Submitted) Get the big continuous rotation servo working.
+  * Draw up a design for a robotic desktop pet.
+  * Prototype any sort of robotic pet.
 * **A**
-  * Draw a design for a robotic desktop pet.
-  * Prototype the pet (you don't have to finish it all this week; you can also work on it next week.)
+  * Prototype a reasonable robotic pet.
+    * Don't forget what we've learned about making boxes, using screws and captive nuts, etc.
 * **A+**
+  * Prototype a wonderful robotic pet.
+    * It should seem cute and alive. 🙂👍
