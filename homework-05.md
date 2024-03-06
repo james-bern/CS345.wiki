@@ -23,7 +23,7 @@ This homework will last 2+ weeks (next week you will also have some other stuff 
   * (Not Submitted) Get a button working to turn on the built-in LED.
   * (Not Submitted) Get a button working to turn on an external LED.
   * (Not Submitted) Get the screen working.
-    * https://www.adafruit.com/product/938
+    * https://www.adafruit.com/product/326
     * Note: You may need to install the library through the Arduino Library Manager (in the Arduino program NOT from a web browser)
   * (Not Submitted) Get the knob working (it also has a RGB led 🙂)
     * https://www.adafruit.com/product/4991
