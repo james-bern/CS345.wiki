@@ -10,6 +10,9 @@ This homework will last 2+ weeks (next week you will also have some other stuff 
 * We will use an [i2c bus](https://learn.adafruit.com/working-with-i2c-devices?view=all).
 * We will use [Stemma QT (qwiic)](https://learn.adafruit.com/introducing-adafruit-stemma-qt?view=all) connectors.
 
+# Printing Stuff
+* The best solution is probably to print to the little display 🙂👍
+  * You can also [print to the Serial Monitor](https://www.arduino.cc/reference/en/language/functions/communication/serial/print/) using `Tools` -> `Serial Monitor`
 
 # Spec
 * **A-**
