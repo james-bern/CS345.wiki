@@ -27,6 +27,7 @@ This homework will last 2+ weeks (next week you will also have some other stuff 
     * Note: You may need to install the library through the Arduino Library Manager (in the Arduino program NOT from a web browser)
   * (Not Submitted) Get the knob working (it also has a RGB led 🙂)
     * https://www.adafruit.com/product/4991
+    * Note: Make sure to solder the big pads too!
   * (Not Submitted) Get the IR remote control & receiver working.
     * https://learn.adafruit.com/ir-sensor?view=all
     * (Optional) Look at the output of the remote when you press the buttons using the front-facing camera of a smart phone.
