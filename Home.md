@@ -32,10 +32,10 @@
 |  6   | [](homework-06) |        12        |     14         |
 |  7   |                                         |        🌞        |     🌞         |
 |  8   |       |        🌞        |     🌞         |
-|  9   | [surface-mount soldering, LAYOUT->KiCAD, Arduino (LED-circuit, light-up lithophane)](homework-09) |  Apr 2  |    4     |
-| 10   | [breadboard, protoboard, through-hole soldering, basic KiCad (LED circuit, LED circuit)                                          ](homework-10) |    6      |      8      |
-| 11   | [                                                                                                                                ](homework-11) |         9        |     11        |
-| 12   | [Project Proposal                                                                                                                ](homework-12) |        16        |     18         |
+|  9   | [post-mortem, review (desk pet postmortem, ...)](homework-09) |  Apr 2  |    4     |
+| 10   | [bearings, reamer, tap, FK, advanced Conversation (robotic arm -- FK checkpoint, bearing checkpoint) IK (robotic arm)](homework-10) |    6      |      8      |
+| 11   | [](homework-11) |         9        |     11        |
+| 12   | [smt soldering (flashlight)](homework-12) |        16        |     18         |
 | 13   | [Final Project                                                                                                                   ](homework-13) |        23        |     25         |
 | 14   | [                                                                                                                                ](homework-14) |        30        | May  2         |
 | 15   | [                                                                                                                                ](homework-15) |         7        |    👻9         |
