@@ -1,3 +1,4 @@
+A
 * Clean your station; put anything you don't want in the cardboard box by the sink.
 * Finish your desk pet.
   * Name your desk pet, and put its name somewhere near it.
@@ -9,3 +10,6 @@
    * 23.87mm diameter hole works well for reaming.
  * Include at least 8 M3 tapped holes (and attach something to it).
    * 2.5mm diameter hole works well for tapping.
+
+A+
+* Make your fidget spinner *amazing*.
