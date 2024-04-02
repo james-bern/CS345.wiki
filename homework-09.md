@@ -1,5 +1,4 @@
-<img height="300" src="https://github.com/james-bern/CS345/assets/5091875/20f050f0-c767-4134-9230-ba882ccc91fd">
-
+<img height="300" src="https://github.com/james-bern/CS345/assets/5091875/4803fd2c-02c1-4cb5-9928-555589b92aaa">
 
 A
 * Clean your station; put anything you don't want in the cardboard box by the sink.
