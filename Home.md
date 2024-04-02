@@ -32,7 +32,7 @@
 |  6   | [](homework-06) |        12        |     14         |
 |  7   |                                         |        🌞        |     🌞         |
 |  8   |       |        🌞        |     🌞         |
-|  9   | [post-mortem, review (desk pet postmortem, ...)](homework-09) |  Apr 2  |    4     |
+|  9   | [bearing (fidget spinner)](homework-09) |  Apr 2  |    4     |
 | 10   | [bearings, reamer, tap, FK, advanced Conversation (robotic arm -- FK checkpoint, bearing checkpoint) IK (robotic arm)](homework-10) |    6      |      8      |
 | 11   | [](homework-11) |         9        |     11        |
 | 12   | [smt soldering (flashlight)](homework-12) |        16        |     18         |
