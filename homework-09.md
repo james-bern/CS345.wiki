@@ -1,5 +1,4 @@
-![image]()
-<img height="400" src="https://github.com/james-bern/CS345/assets/5091875/20f050f0-c767-4134-9230-ba882ccc91fd">
+<img height="300" src="https://github.com/james-bern/CS345/assets/5091875/20f050f0-c767-4134-9230-ba882ccc91fd">
 
 
 A
