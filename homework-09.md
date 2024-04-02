@@ -12,9 +12,9 @@ A
     * NOTE: Conversation can only revolve a full 360 deg; you will need to add an extrude cut to get the cuts.
 * Design a metal fidget spinner and email me the DXF.
  * Assume we will use 1/8" aluminum.
- * Include at least one of the 24x15x5 bearings.
+ * Include 1x of the 24x15x5 bearings.
    * 23.87mm diameter hole works well for reaming.
- * Include at least 8 M3 tapped holes.
+ * Include at least 4x M3 tapped holes.
    * 2.5mm diameter hole works well for tapping.
    * Attach some nice 3D-printed plastic piece(s) to your fidget spinner using these tapped holes.
 
