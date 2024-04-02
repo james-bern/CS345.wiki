@@ -6,7 +6,10 @@ A
 * Finish your desk pet.
   * Name your desk pet, and put its name somewhere near it.
 * 3D-print and assemble a copy of the plastic green, yellow, pink, and blue lazy suzan using layout and conversation.
- * Do NOT measure the original.
+  * Do NOT measure the original.
+  * Revolves in Conversation are your friend :)
+    * NOTE: To revolve in conversation, the sketch must be in the right half plane.
+    * NOTE: Conversation can only revolve a full 360 deg; you will need to add an extrude cut to get the cuts.
 * Design a metal fidget spinner and email me the DXF.
  * Assume we will use 1/8" aluminum.
  * Include at least one of the 24x15x5 bearings.
