@@ -32,8 +32,8 @@
 |  6   | [](homework-06) |        12        |     14         |
 |  7   |                                         |        🌞        |     🌞         |
 |  8   |       |        🌞        |     🌞         |
-|  9   | [bearings, tapping (fidget spinner)](homework-09) |  Apr 2  |    4     |
-| 10   | [bearings, reamer, tap, FK, advanced Conversation (robotic arm -- FK checkpoint, bearing checkpoint) IK (robotic arm)](homework-10) |    6      |      8      |
+|  9   | [bearings, tapping, advanced Conversation (lazy susan, fidget spinner part 1)](homework-09) |  Apr 2  |    4     |
+| 10   | [reamer, arbor press, FK, IK (fidget spinner part 2, robot arm part 1)](homework-10) |    6      |      8      |
 | 11   | [](homework-11) |         9        |     11        |
 | 12   | [smt soldering (flashlight)](homework-12) |        16        |     18         |
 | 13   | [Final Project                                                                                                                   ](homework-13) |        23        |     25         |
