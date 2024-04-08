@@ -2,6 +2,8 @@
 
 # Hello
 
+This is a 2+ week homework. We will be making metal robotic arms.
+
 # Spec
 
 * **A**
