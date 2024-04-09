@@ -18,7 +18,8 @@ This is a 2+ week homework. We will be making metal robotic arms.
   * Your robot arm will be judged based on...
     * How well it can write its name.
     * How well it can walk.
-    * How well you can teleoperate it (using, for example, the laptop arrow keys) to solve a maze. (Maze will be drawn by me the day of.
+    * How well you can teleoperate it (using, for example, the laptop arrow keys) to solve a maze.
+      * Maze will be drawn by me the day of.
   * Your robot arm can use up to
     * 2x of the provided servos
     * 2x of the provided bearings
@@ -28,3 +29,4 @@ This is a 2+ week homework. We will be making metal robotic arms.
   * You can use 3D-printing and/or waterjet cutting.
     * ✨ If designing a metal arm, please first make a plastic copy so you can be sure it all fits together.
   * For the competition, you can either clamp your robot arm down with one of the clamps or I can hold it down for you.
+  * For paper, we will use the sketchpad with "JIM" on it, which I have left next to my example robots.
