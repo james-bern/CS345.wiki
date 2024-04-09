@@ -24,7 +24,7 @@ This is a 2+ week homework. We will be making metal robotic arms.
     * 2x of the provided servos
     * 2x of the provided bearings
     * 2x of the provided long standoffs
-    * 4x of the provided long standoffs
+    * 4x of the provided short standoffs
     * 1x 12" x 12" plate of rather sus 6061 aluminum 
   * You can use 3D-printing and/or waterjet cutting.
     * ✨ If designing a metal arm, please first make a plastic copy so you can be sure it all fits together.
