@@ -32,3 +32,4 @@ This is a 2+ week homework. We will be making metal robotic arms.
     * ✨ If designing a metal arm, please first make a plastic copy so you can be sure it all fits together.
   * For the competition, you can either clamp your robot arm down with one of the clamps or I can hold it down for you.
   * For paper, we will use the sketchpad with "JIM" on it, which I have left next to my example robots.
+  * You must draw using a standard black sharpie. (Like the ones that have been on your desk.)
