@@ -25,7 +25,9 @@ This is a 2+ week homework. We will be making metal robotic arms.
     * 2x of the provided bearings
     * 2x of the provided long standoffs
     * 4x of the provided short standoffs
-    * 1x 12" x 12" plate of rather sus 6061 aluminum 
+    * 1x 300mm x 300mm x 3mm plate of rather sus 6061 aluminum
+      * https://www.amazon.com/Aluminum-Thickness-Rectangle-Protective-Polished/dp/B08YFJ1JV4/ref=cm_cr_arp_d_product_top?ie=UTF8
+      * NOTE: Do NOT rely on the thickness of your plate being exactly what it says on the label!
   * You can use 3D-printing and/or waterjet cutting.
     * ✨ If designing a metal arm, please first make a plastic copy so you can be sure it all fits together.
   * For the competition, you can either clamp your robot arm down with one of the clamps or I can hold it down for you.
