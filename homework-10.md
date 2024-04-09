@@ -21,7 +21,7 @@ This is a 2+ week homework. We will be making metal robotic arms.
     * How well you can teleoperate it (using, for example, the laptop arrow keys) to solve a maze.
       * Maze will be drawn by me the day of.
   * Your robot arm can use up to
-    * 2x of the provided servos
+    * 3x of the provided (regular; NOT continuous rotation) servos
     * 2x of the provided bearings
     * 2x of the provided long standoffs
     * 4x of the provided short standoffs
