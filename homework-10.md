@@ -14,7 +14,7 @@ This is a 2+ week homework. We will be making metal robotic arms.
 
 * **A - A+**
 * Finish your fidget spinner.
-* Submit a reasonable robot arm.
+* Demo a reasonable robot arm on Tuesday, April 23.
   * Your robot arm will be judged based on...
     * How well it can write its name.
     * How well it can walk.
@@ -24,5 +24,7 @@ This is a 2+ week homework. We will be making metal robotic arms.
     * 2x of the provided bearings
     * 2x of the provided long standoffs
     * 4x of the provided long standoffs
+    * 1x 12" x 12" plate of rather sus 6061 aluminum 
   * You can use 3D-printing and/or waterjet cutting.
+    * ✨ If designing a metal arm, please first make a plastic copy so you can be sure it all fits together.
   * For the competition, you can either clamp your robot arm down with one of the clamps or I can hold it down for you.
