@@ -33,7 +33,7 @@
 |  7   |                                         |        🌞        |     🌞         |
 |  8   |       |        🌞        |     🌞         |
 |  9   | [bearings, tapping, advanced Conversation (lazy susan, fidget spinner part 1)](homework-09) |  Apr 2  |    4     |
-| 10   | [reamer, arbor press, FK, IK (fidget spinner part 2, robot arm part 1)](homework-10) |    9      |    11     |
+| 10   | [reamer, arbor press, FK, IK (fidget spinner part 2, robot arm)](homework-10) |    9      |    11     |
 | 11   | [](homework-11) |        16      |     18     |
 | 12   | [smt soldering (flashlight)](homework-12) |        23    |    25         |
 | 13   | [Final Project                                                                                                                   ](homework-13) |        30     |     May 2      |
