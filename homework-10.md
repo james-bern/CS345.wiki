@@ -43,8 +43,9 @@ This is a 2+ week homework. We will be making metal robotic arms.
 - If you aren't sure what this all means please ask! :)
 
 # Software Hints
-Here was my development trajectory for getting this to work:
+Here was my development trajectory:
 - draw the robot as two lines using forward kinematics
+  - NOTE: you can use pygame (https://www.pygame.org/docs/ref/draw.html)
 - be able to change the motor angles myself
 - be able to specify a target position
 - make the robot go to that target position using inverse kinematics
