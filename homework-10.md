@@ -13,7 +13,7 @@ This is a 2+ week homework. We will be making metal robotic arms.
 # Spec
 
 * **A - A+**
-* Finish your fidget spinner.
+* Finish your fidget spinner (no rush, just have it done by ~April 23)
 * Demo a reasonable robot arm on Tuesday, April 23.
   * Your robot arm will be judged based on...
     * How well it can write its name.
@@ -22,9 +22,9 @@ This is a 2+ week homework. We will be making metal robotic arms.
       * Maze will be drawn by me the day of.
   * Your robot arm can use up to
     * 3x of the provided (regular; NOT continuous rotation) servos
-    * 2x of the provided bearings
-    * 2x of the provided long standoffs
-    * 4x of the provided short standoffs
+    * 3x of the provided bearings
+    * 6x of the provided long standoffs
+    * 6x of the provided short standoffs
     * 1x 300mm x 300mm x 3mm plate of rather sus 6061 aluminum
       * https://www.amazon.com/Aluminum-Thickness-Rectangle-Protective-Polished/dp/B08YFJ1JV4/ref=cm_cr_arp_d_product_top?ie=UTF8
       * NOTE: Do NOT rely on the thickness of your plate being exactly what it says on the label!
@@ -33,3 +33,27 @@ This is a 2+ week homework. We will be making metal robotic arms.
   * For the competition, you can either clamp your robot arm down with one of the clamps or I can hold it down for you.
   * For paper, we will use the sketchpad with "JIM" on it, which I have left next to my example robots.
   * You must draw using a standard black sharpie. (Like the ones that have been on your desk.)
+
+# Electronics Hints
+- (Unless you already have a board you can repurpose) I highly recommend grabbing a big fresh protoboard and soldering on...
+  - Female header for the metro mini
+  - Female header for the battery pack pins
+  - Male header for the servos
+  - Solid core copper wire to connect anything you need to connect
+- If you aren't sure what this all means please ask! :)
+
+# Software Hints
+Here was my development trajectory for getting this to work:
+- draw the robot as two lines using forward kinematics
+- be able to change the motor angles myself
+- be able to specify a target position
+- make the robot go to that target position using inverse kinematics
+- be able to specify a target trajectory (just a list of target points)
+  - NOTE: just because your simulation can reach a point doesn't mean the real robot can! the real servos can only spin so far! (pick an simple trajectory to start--maybe a relatively small box or a circle)
+- solve IK over and over to get the corresponding motor angle sequence
+- convert it into units that make sense for the real robot
+  - NOTE: this is tricky and hard to test (without just trying it on the real robot)! be careful! ask questions!
+  - NOTE: be sure you're using `servo.writeMicroseconds(...)` instead of the less precise `servo.write(...)`; `servo.write(...)` is hot garbage for our purposes
+- get the motor sequence into an arduino program (i just stored it as a big array)
+  - NOTE: the metro mini has pretty severe memory limits; make sure you don't 
+
