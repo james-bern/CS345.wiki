@@ -61,5 +61,5 @@ Here was my development trajectory (we will review it in class):
   - NOTE: this is tricky and hard to test (without just trying it on the real robot)! be careful! ask questions!
   - NOTE: be sure you're using `servo.writeMicroseconds(...)` instead of the less precise `servo.write(...)`; `servo.write(...)` is hot garbage for our purposes
 - get the motor sequence into an arduino program (i just stored it as a big array)
-  - NOTE: the metro mini has pretty severe memory limits; make sure you don't 
+  - NOTE: the metro mini has pretty severe memory limits; you may not be able to store as long of a sequence of motor angles as you would like
 
