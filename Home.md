@@ -37,7 +37,7 @@
 | 11   | [](homework-11) |        16      |     18     |
 | 12   | [smt soldering (flashlight)](homework-12) |        23    |    25         |
 | 13   | [Final Project                                                                                                                   ](homework-13) |        30     |     May 2      |
-| 14   | [                                                                                                                                ](homework-14) |        9      |  👻9         |
+| 14   | [                                                                                                                                ](homework-14) |       7    |  👻9         |
 
 * 👨‍🏫 Lecture
 * 🧙 Tutorial (bring laptop)
