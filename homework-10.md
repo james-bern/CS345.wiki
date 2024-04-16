@@ -64,6 +64,7 @@ Here was my development trajectory (we will review it in class):
   - NOTE: the metro mini has pretty severe memory limits; you may not be able to store as long of a sequence of motor angles as you would like
 
 # Pygame Forward Kinematics
+
 ```python
 from math import *
 
@@ -74,7 +75,6 @@ from math import *
 import pygame
 
 pygame.init()
-screen = pygame.display.set_mode([512, 512])
 clock = pygame.time.Clock()
 
 def begin_frame():
@@ -95,6 +95,8 @@ BLACK = (  0,   0,   0)
 RED   = (255,   0,   0)
 GREEN = (  0, 255,   0)
 BLUE  = (  0,   0, 255)
+
+screen = pygame.display.set_mode([512, 512])
 
 def pygame_from_world(p_world):
     return [256 + p_world[0], 256 - p_world[1]]
