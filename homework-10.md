@@ -54,7 +54,7 @@ Here was my development trajectory (we will review it in class):
 - make the robot go to that target position using inverse kinematics
   - you will probably want to use atan2: https://en.wikipedia.org/wiki/Atan2
   - when passing an argument to acos, remember the range (y-value) of cos, goes from -1 to 1
-    - you may want to do something like this:
+    - if you're getting a "math domain error," you may want to do something like this:
         ```python
         arg_to_cos = ...
         arg_to_cos = min(max(arg_to_cos, -1.0), 1.0) # clamp to [-1, 1]
