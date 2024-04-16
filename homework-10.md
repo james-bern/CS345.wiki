@@ -34,21 +34,26 @@ This is a 2+ week homework. We will be making metal robotic arms.
   * For paper, we will use the sketchpad with "JIM" on it, which I have left next to my example robots.
   * You must draw using a standard black sharpie. (Like the ones that have been on your desk.)
 
+# Mechanical Hints
+- Jim will help you ream and tap!--Don't try this by yourself!
+
 # Electronics Hints
-- (Unless you already have a board you can repurpose) I highly recommend grabbing a big fresh protoboard and soldering on...
-  - Female header for the metro mini
-  - Female header for the battery pack pins
-  - Male header for the servos
+- (Unless you already have a board from your desk pet that you can repurpose) I highly recommend grabbing a fresh protoboard and soldering on...
+  - Female header for attaching the metro mini
+  - Female header for attaching the battery pack pins
+  - Male header for attaching the servos
   - Solid core copper wire to connect anything you need to connect
 - If you aren't sure what this all means please ask! :)
 
 # Software Hints
-Here was my development trajectory:
+Here was my development trajectory (we will review it in class):
 - draw the robot as two lines using forward kinematics
   - NOTE: you can use pygame (https://www.pygame.org/docs/ref/draw.html)
 - be able to change the motor angles myself
 - be able to specify a target position
 - make the robot go to that target position using inverse kinematics
+  - you will probably want to use atan2: https://en.wikipedia.org/wiki/Atan2
+  - here is a really nice derivation: https://www.youtube.com/watch?v=IKOGwoJ2HLk
 - be able to specify a target trajectory (just a list of target points)
   - NOTE: just because your simulation can reach a point doesn't mean the real robot can! the real servos can only spin so far! (pick an simple trajectory to start--maybe a relatively small box or a circle)
 - solve IK over and over to get the corresponding motor angle sequence
