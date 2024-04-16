@@ -53,6 +53,13 @@ Here was my development trajectory (we will review it in class):
 - be able to specify a target position
 - make the robot go to that target position using inverse kinematics
   - you will probably want to use atan2: https://en.wikipedia.org/wiki/Atan2
+  - when passing an argument to acos, remember the range (y-value) of cos, goes from -1 to 1
+    - you may want to do something like this:
+        ```python
+        arg_to_cos = ...
+        arg_to_cos = min(max(arg_to_cos, -1.0), 1.0) # clamp to [-1, 1]
+        ... = acos(arg_to_cos)
+        ```
   - here is a really nice derivation: https://www.youtube.com/watch?v=IKOGwoJ2HLk
 - be able to specify a target trajectory (just a list of target points)
   - NOTE: just because your simulation can reach a point doesn't mean the real robot can! the real servos can only spin so far! (pick an simple trajectory to start--maybe a relatively small box or a circle)
