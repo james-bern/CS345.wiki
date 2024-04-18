@@ -70,7 +70,19 @@ Here was my development trajectory (we will review it in class):
 - get the motor sequence into an arduino program (i just stored it as a big array)
   - NOTE: the metro mini has pretty severe memory limits; you may not be able to store as long of a sequence of motor angles as you would like
 
-# Pygame Forward Kinematics
+# Inverse Kinematics App Pseudocode
+```
+global variables:
+- target # this persists across frames so we can "warm-start" the optimization each frame
+
+while true:                     # # a single frame of our app:
+    target <- mousePosition     # pick a target (here, the mouse position)
+    theta  <- IK(target, theta) # solve IK to convergence (gradient is ~0) starting from the previous choice of theta
+    p      <- FK(theta)         # solve FK to find new position of the robot
+    draw(p)                     # draw the new state of the robot
+```
+
+# Pygame Forward Kinematics App
 
 ```python
 from math import *
@@ -135,8 +147,7 @@ while begin_frame():
     draw_point(mouse, GREEN)
 ```
 
-# Pygame Inverse Kinematics (optimization version; 3-link arm; middle link can change its length)
-
+# Pygame Inverse Kinematics App (optimization version; 3-link arm; middle link can change its length)
 
 ```python
 from math import *
