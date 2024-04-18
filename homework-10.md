@@ -14,7 +14,7 @@ This is a 2+ week homework. We will be making metal robotic arms.
 
 * **A - A+**
 * Finish your fidget spinner (no rush, just have it done by ~April 23)
-* Demo a reasonable robot arm on Tuesday, April 23.
+* Demo a reasonable robot arm in class on Thursday, April 25.
   * Your robot arm will be judged based on...
     * How well it can write its name.
     * How well it can walk.
