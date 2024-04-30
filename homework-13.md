@@ -1,0 +1,11 @@
+<img width="573" alt="image" src="https://github.com/james-bern/CS345/assets/5091875/6631d7e4-67cc-41a4-afa7-aeccc5ffe884">
+ 
+Complete 1 (A-), 2 (A), or 3 (A+) of the following options:
+* Solder up 2x working flashlight PCB's. One lab partner must solder each.
+* Create a working planetary gearbox using LAYOUT and a 3D-printer. Include a handle or two. Inspiration: https://www.youtube.com/watch?app=desktop&v=TzJkD87eQNI
+* Make a copy of your robot arm out of metal.
+* Write a 1-2 page research report on any number of the following robots explaining a bit about each of their history, principle of operation, and envisioned applications.
+  * Stretch (Boston Dynamics)
+  * ATHLETE (JPL)
+  * M-Blocks (John Romanishin)
+  * Velox (Pliant Energy)
