@@ -9,3 +9,4 @@
   * ATHLETE (JPL)
   * M-Blocks (John Romanishin)
   * Velox (Pliant Energy)
+  * Switchblade (AeroVironment)
