@@ -10,7 +10,36 @@
 * [Lab Open Hours](https://docs.google.com/spreadsheets/d/1eejCFBBIMhVm1kZvwK9jKQNPRs3UR_gVD4MueSi3aP8/edit?usp=sharing)
 * [Lecture Videos](https://williams.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22a4b93f3e-8524-4990-a468-b10e01124816%22)
 
-### Calendar
+
+# Syllabus
+
+## What to Expect
+* Your **final grade** is 100% Homework.
+    * Homework will typically have three levels. They are intended to be completed in order. (If the A- level was fun, try the A. If the A was fun, try the A+.)
+        * A-  (90): Easier project; more guided.
+        * A   (95): Harder project that builds off the A-.
+        * A+ (100): Open-ended mildly-terrifying project.
+        * NOTE: An unsuccessful attempt at the A- will score between 0-80 points depending on how far you got.
+            * If you fix it after the due date, you can score up to an 80.
+    * Style
+        * Straight-forward code/engineering that "gets the job done" will score the full points for its level.
+        * Code/engineering that "works" but is horrifying will lose 1-20 points.
+            * If you fix it, you can have all the points back.
+
+
+## Books
+* [FUNdaMENTALs of Design](https://pergatory.mit.edu/resources/fundamentals.html)
+
+
+## Inclusivity
+
+* Williams College values an inclusive environment, and so do I. In this class, we welcome anyone regardless of age, background, beliefs, ethnicity, gender, gender identity, gender expression, national origin, religious affiliation, sexual orientation, and other visible and non visible categories. I am available to address any questions or concerns in person or over email.
+
+## Health and Accessibility Resources
+
+* Students with disabilities or disabling conditions who experience barriers in this course are encouraged to contact me to discuss options for access and full course participation. The Office of Accessible Education is also available to facilitate the removal of barriers and to ensure access and reasonable accommodations.  Students with documented disabilities or disabling conditions of any kind who may need accommodations for this course or who have questions about appropriate resources are encouraged to contact the Office of Accessible Education at [oaestaff@williams.edu](mailto:oaestaff@williams.edu).
+
+## Calendar
 
 * **Homework** is released on Tuesday and is due on the following **Tuesday, in-person, at the beginning of lecture.**
 * **Lectures** are Tuesday and Thursday in TCL 206 from 9:55 - 11:10 am.
@@ -46,30 +75,3 @@
 * 🖼️ class is at WCMA
 * 🌞📚 no class
 
-# Syllabus
-
-## What to Expect
-* Your **final grade** is 100% Homework.
-    * Homework will typically have three levels. They are intended to be completed in order. (If the A- level was fun, try the A. If the A was fun, try the A+.)
-        * A-  (90): Easier project; more guided.
-        * A   (95): Harder project that builds off the A-.
-        * A+ (100): Open-ended mildly-terrifying project.
-        * NOTE: An unsuccessful attempt at the A- will score between 0-80 points depending on how far you got.
-            * If you fix it after the due date, you can score up to an 80.
-    * Style
-        * Straight-forward code/engineering that "gets the job done" will score the full points for its level.
-        * Code/engineering that "works" but is horrifying will lose 1-20 points.
-            * If you fix it, you can have all the points back.
-
-
-## Books
-* [FUNdaMENTALs of Design](https://pergatory.mit.edu/resources/fundamentals.html)
-
-
-## Inclusivity
-
-* Williams College values an inclusive environment, and so do I. In this class, we welcome anyone regardless of age, background, beliefs, ethnicity, gender, gender identity, gender expression, national origin, religious affiliation, sexual orientation, and other visible and non visible categories. I am available to address any questions or concerns in person or over email.
-
-## Health and Accessibility Resources
-
-* Students with disabilities or disabling conditions who experience barriers in this course are encouraged to contact me to discuss options for access and full course participation. The Office of Accessible Education is also available to facilitate the removal of barriers and to ensure access and reasonable accommodations.  Students with documented disabilities or disabling conditions of any kind who may need accommodations for this course or who have questions about appropriate resources are encouraged to contact the Office of Accessible Education at [oaestaff@williams.edu](mailto:oaestaff@williams.edu).
