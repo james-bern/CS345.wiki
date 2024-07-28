@@ -1,4 +1,17 @@
-This course is a hands-on exploration of topics in robotics and digital fabrication. We will experience firsthand how ideas and methods from computer science can be applied to make physical objects, including robots and other machines. The emphasis will be on creative, hands-on experimentation. Along the way, students will learn the basics of embedded systems programming (Arduino), breadboarding, soldering, printed circuit board (PCB) design, mechanical computer-aided design (CAD)–both conventional (OnShape) and programmatic (OpenSCAD)–as well digital fabrication (3D-printing, laser cutting). Students will learn both how to build their own prototypes and how to send out designs to have parts machined professionally. Students will work in teams throughout. The course will culminate in a team robotic design competition testing both functionality and creativity.
+```
+    v
+ [ . . ] ~ robots!
+ o-[_]-o
+   | |                           
+```
+[Jim Bern](https://github.com/james-bern/website/wiki) Winter 2023-24 @ Williams College
+
+### Links
+* [Lab Open Hours](https://docs.google.com/spreadsheets/d/1eejCFBBIMhVm1kZvwK9jKQNPRs3UR_gVD4MueSi3aP8/edit?usp=sharing)
+* [Lecture Videos](https://williams.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22a4b93f3e-8524-4990-a468-b10e01124816%22)
+
+
+# Syllabus
 
 ## What to Expect
 
