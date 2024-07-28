@@ -46,10 +46,6 @@
 * 🖼️ class is at WCMA
 * 🌞📚 no class
 
-```diff
-- NOTE: the first day of class was Wednesday, Jan 31.
-```
-
 # Syllabus
 
 ## What to Expect
