@@ -10,7 +10,7 @@
 * [Lab Open Hours](https://docs.google.com/spreadsheets/d/1eejCFBBIMhVm1kZvwK9jKQNPRs3UR_gVD4MueSi3aP8/edit?usp=sharing)
 * [Lecture Videos](https://williams.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22a4b93f3e-8524-4990-a468-b10e01124816%22)
 
-### Tentative Calendar
+### Calendar
 
 * **Homework** is released on Tuesday and is due on the following **Tuesday, in-person, at the beginning of lecture.**
 * **Lectures** are Tuesday and Thursday in TCL 206 from 9:55 - 11:10 am.
