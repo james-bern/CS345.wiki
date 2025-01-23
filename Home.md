@@ -4,47 +4,51 @@
 
 ## Announcements
 
+* The first day of class is Wednesday, Feb 5.
+
 ## Calendar
 
-* **Homework** is released on Tuesday and is due on the following **Tuesday, in-person, at the beginning of lecture.**
+* **Homework** is released and due at the start of your Tuesday lab section.
 * **Lectures** are Tuesday and Thursday in TCL 206 from 9:55 - 11:10 am.
+    * Lecture attendance is optional on Thursdays.
 * **Lab** is Tuesday in Hopper (South Science) 016 (floor 0; not floor 1; not floor 00).
     * Lab Section 03 is from 1 - 2:30 pm.
     * Lab Section 04 is from 2:30 - 4 pm.
+    * Lab attendance is mandatory; you must attend your assigned section.
 
-| Week | Homework                                                                                                            | 🧙👩‍🔬 tue | 👨‍🏫 thu |
-| :--: | :--                                                                                                                                      |  --:             |  --:           | 
-|      | MECHANICAL                                                                                                                               |                  |                |
-|  0   | [DXF filetype, STL filetype, (Pac-Man screesnshot, pyramid/house screenshot)                                                     ](homework-00) |                  |                |
-|  1   | [callipers, dimensioned drawings, LAYOUT, OpenSCAD, Conversation, basic 3D-printing (pyramid/house, plastic puzzle pieces, names, jig, castle)](homework-01) |    Feb  6        |      8         |
-|  2   | [screwdriver, pliers, screws, nuts, 3D-printing with supports, basic assembly, basic procedular generation (boxes, Lithophane, pantograph)                    ](homework-02) |        13        |     15         |
-|  3   | [Solidworks (sketches--dimensions, relations, assembly--relations) (more boxes)](homework-03) |        20        |     22         |
-|  4   | [breadboard, protoboard, through-hole soldering, basic KiCad (LED circuit, LED circuit board)](homework-04) |        27        |     29         |
-|  5   | [Arduino, sensors, actuators (robotic desktop pet))](homework-05) |    Mar  5        |      🖼️7         |
-|  6   | [](homework-06) |        12        |     14         |
-|  7   |                                         |        🌞        |     🌞         |
-|  8   |       |        🌞        |     🌞         |
-|  9   | [bearings, tapping, advanced Conversation (lazy susan, fidget spinner part 1)](homework-09) |  Apr 2  |    4     |
-| 10   | [reamer, arbor press, FK, IK (fidget spinner part 2, robot arm)](homework-10) |    9      |    11     |
-| 11   | [](homework-11) |        16      |     18     |
-| 12   |  |        23    |    25         |
-| 13   | [last homework](homework-13) |        30     |     May 2      |
-| 14   | [                                                                                                                                ](homework-14) |       7    |  👻9         |
+|Week| Homework|🧙👩‍🔬 Tuesday|👨‍🏫 Thursday|
+|:--:|:--|--:|--:| 
+|0|[DXF filetype, STL filetype, (Pac-Man screesnshot, pyramid/house screenshot)](HW00)|||
+|1|[callipers, dimensioned drawings, LAYOUT, OpenSCAD, Conversation, basic 3D-printing (pyramid/house, plastic puzzle pieces, names, jig, castle)](HW01)|Feb  11|13|
+|2|[screwdriver, pliers, screws, nuts, 3D-printing with supports, basic assembly, basic procedular generation (boxes, Lithophane, pantograph)](HW02)|18|20|
+|3|[Solidworks (sketches--dimensions, relations, assembly--relations) (more boxes)](HW03)|25|27|
+|4|[breadboard, protoboard, through-hole soldering, basic KiCad (LED circuit, LED circuit board)](HW04)|Mar 4|6|
+|5|[Arduino, sensors, actuators (robotic desktop pet))](HW05)|11|13|
+|6|[](HW06)|18|20|
+|7||🌞|🌞|
+|8|[bearings, tapping, advanced Conversation (lazy susan, fidget spinner part 1)](HW08)|🌞|Apr 3|
+|9|[reamer, arbor press, FK, IK (fidget spinner part 2, robot arm)](HW09)|8|10|
+|10|[](HW10)|15|17|
+|11|[last homework](HW11)|22|25|
+|12|[](HW12)|29|May 1|
+|13|[](HW13)|6|8|
+|14|[](HW14)|13|15|
 
 * 👨‍🏫 Lecture
 * 🧙 Tutorial (bring laptop)
 * 👨‍🔬 Lab (work on homework)
 * 👻 final project demo
-* 🖼️ class is at WCMA
 * 🌞📚 no class
 
 
 ## What to Expect
 
 * Your **final grade** is 100% Homework.
-    * Homework is graded on an A- (90), A (95), A+ (100) scale.
-    * You must finish the A- part before attempting the A, and finish the A part before attempting the A+.
-
+    * Some homeworks have "levels," typically A- (90), A (95), A+ (100).
+        * You must finish the A- part before attempting the A, and finish the A part before attempting the A+.
+        * (A perfect submission of the A-level assignment gets 95 points; an imperfect submission may get fewer.)
+    * We will go over your homework together in lab.
+    * You can resubmit any homework for full points back.
 
 ## Reading List
 
