@@ -1,13 +1,12 @@
 # CS345
+
 ## Links
 ### [Lab Open Hours](https://docs.google.com/spreadsheets/d/1eejCFBBIMhVm1kZvwK9jKQNPRs3UR_gVD4MueSi3aP8/edit?usp=sharing) &nbsp; [Lecture Videos](https://williams.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22a4b93f3e-8524-4990-a468-b10e01124816%22) &nbsp; [Jim'sWebsite](https://james-bern.github.io)
 
 ## Announcements
-
 * The first day of class is Wednesday, Feb 5.
 
 ## Calendar
-
 * **Homework** is released and due at the start of your Tuesday lab section.
 * **Lectures** are Tuesday and Thursday in TCL 206 from 9:55 - 11:10 am.
     * Lecture attendance is optional on Thursdays.
@@ -40,26 +39,19 @@
 * 👻 final project demo
 * 🌞📚 no class
 
-
 ## What to Expect
-
 * Your **final grade** is 100% Homework.
     * Some homeworks have "levels," typically A- (90), A (95), A+ (100).
         * You must finish the A- part before attempting the A, and finish the A part before attempting the A+.
-        * (A perfect submission of the A-level assignment gets 95 points; an imperfect submission may get fewer.)
+        * A perfect submission of the A-level assignment gets 95 points; an imperfect submission may get fewer.
     * We will go over your homework together in lab.
     * You can resubmit any homework for full points back.
 
 ## Reading List
-
 * [FUNdaMENTALs of Design](https://pergatory.mit.edu/resources/fundamentals.html)
 
 ## Inclusivity
-
 * Williams College values an inclusive environment, and so do I. In this class, we welcome anyone regardless of age, background, beliefs, ethnicity, gender, gender identity, gender expression, national origin, religious affiliation, sexual orientation, and other visible and non visible categories. I am available to address any questions or concerns in person or over email.
 
 ## Health and Accessibility Resources
-
 * Students with disabilities or disabling conditions who experience barriers in this course are encouraged to contact me to discuss options for access and full course participation. The Office of Accessible Education is also available to facilitate the removal of barriers and to ensure access and reasonable accommodations.  Students with documented disabilities or disabling conditions of any kind who may need accommodations for this course or who have questions about appropriate resources are encouraged to contact the Office of Accessible Education at [oaestaff@williams.edu](mailto:oaestaff@williams.edu).
-
-
