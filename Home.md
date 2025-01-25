@@ -51,10 +51,13 @@
 * [FUNdaMENTALs of Design](https://pergatory.mit.edu/resources/fundamentals.html)
 
 ## Inclusivity
-* I want this course to be accessible to all students, regardless of prior experience. My lectures will intentionally review concepts like high school geometry and trig. Additionally, it is important to me that all students in the course feel welcome and comfortable sharing and asking questions in class. I like answering questions.
+* I want this course to be accessible to all students, regardless of prior experience. My lectures will intentionally review concepts like high school geometry and trig.
+* It want all students in the course to feel welcome and comfortable sharing and asking questions. I like answering questions.
 
 ## Physical and Mental Health
-* It is much more important to me that you are healthy than that you do all the homework. Please follow medical advice on things like concussions. If you are struggling, please feel free to let me know and we can make a plan together. 
+* It is much more important to me that you are healthy than that you do all the homework. 
+* Please follow medical advice on things like concussions.
+* If you are struggling, please feel free to let me know and we can make a plan together. 
 
 ## College Statement on Accommodations
 * Students with disabilities or disabling conditions who experience barriers in this course are encouraged to contact me to discuss options for access and full course participation. The Office of Accessible Education is also available to facilitate the removal of barriers and to ensure access and reasonable accommodations.  Students with documented disabilities or disabling conditions of any kind who may need accommodations for this course or who have questions about appropriate resources are encouraged to contact the Office of Accessible Education at [oaestaff@williams.edu](mailto:oaestaff@williams.edu).
