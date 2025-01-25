@@ -51,7 +51,7 @@
 * [FUNdaMENTALs of Design](https://pergatory.mit.edu/resources/fundamentals.html)
 
 ## Inclusivity
-* I want this course to be accessible to all students, regardless of prior experience. My lectures will intentionally review concepts like high school geometry and trig. Additionally, it is important to me that all students in the course feel welcome and comfortable sharing and asking questions in class. I like answering questions. Please feel free to reach out to me in-person or over email with any concerns or suggestions. 
+* I want this course to be accessible to all students, regardless of prior experience. My lectures will intentionally review concepts like high school geometry and trig. Additionally, it is important to me that all students in the course feel welcome and comfortable sharing and asking questions in class. I like answering questions.
 
 ## Physical and Mental Health
 * It is much more important to me that you are healthy than that you do all the homework. Please follow medical advice on things like concussions. If you are struggling, please feel free to let me know and we can make a plan together. 
