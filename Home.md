@@ -60,5 +60,5 @@
 * Please follow medical advice on things like concussions.
 * If you are struggling, please feel free to let me know and we can make a plan together. 
 
-## College Statement on Accommodations
-* Students with disabilities or disabling conditions who experience barriers in this course are encouraged to contact me to discuss options for access and full course participation. The Office of Accessible Education is also available to facilitate the removal of barriers and to ensure access and reasonable accommodations.  Students with documented disabilities or disabling conditions of any kind who may need accommodations for this course or who have questions about appropriate resources are encouraged to contact the Office of Accessible Education at [oaestaff@williams.edu](mailto:oaestaff@williams.edu).
+## Office of Accessible Education
+* The Office of Accessible Education is available to facilitate the removal of barriers and to ensure access and reasonable accommodations.  Students with documented disabilities or disabling conditions of any kind who may need accommodations for this course or who have questions about appropriate resources are encouraged to contact the Office of Accessible Education at [oaestaff@williams.edu](mailto:oaestaff@williams.edu).
