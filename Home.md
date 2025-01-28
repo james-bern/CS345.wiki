@@ -8,7 +8,7 @@
 
 ## Calendar
 * **Homework** is released and due at the start of your Tuesday lab section.
-* **Lectures** are Tuesday and Thursday in ??? from 9:55 - 11:10 am.
+* **Lectures** are Tuesday and Thursday in Schow 030B from 9:55 - 11:10 am.
     * Lecture attendance is optional on Thursdays.
 * **Lab** is Tuesday in Hopper (South Science) 016 (floor 0; not floor 1; not floor 00).
     * Lab Section 03 is from 1 - 2:30 pm.
