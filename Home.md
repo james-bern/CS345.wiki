@@ -23,7 +23,7 @@
 |3|[Solidworks (sketches--dimensions, relations, assembly--relations) (more boxes)](HW03)|25|27|
 |4|[breadboard, protoboard, through-hole soldering, basic KiCad (LED circuit, LED circuit board)](HW04)|Mar 4|6|
 |5|[Arduino, sensors, actuators (robotic desktop pet))](HW05)|11|13|
-|6|[](HW06)|18|20👨‍🔬|
+|6|[](HW06)|18|20☃️|
 |7||🌞|🌞|
 |8|[bearings, tapping, advanced Conversation (lazy susan, fidget spinner part 1)](HW08)|🌞|Apr 3|
 |9|[reamer, arbor press, FK, IK (fidget spinner part 2, robot arm)](HW09)|8|10|
@@ -35,10 +35,10 @@
 
 * 👨‍🏫 Lecture
 * 🧙 Tutorial (bring laptop)
-* 👨‍🔬 Lab (work on homework)
+* 👩‍🔬 Lab (work on homework)
 * 👻 Final Project Demo
 * 🌞📚 No Class
-* 👨‍🔬 Guest Lecture (Prof G)
+* ☃️ Guest Lecture (Prof G)
 
 ## What to Expect
 * Your **final grade** is 100% Homework.
