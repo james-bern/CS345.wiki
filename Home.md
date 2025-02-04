@@ -1,7 +1,7 @@
 # CS345
 
 ## Links
-### [Lab Open Hours](https://docs.google.com/spreadsheets/d/1eejCFBBIMhVm1kZvwK9jKQNPRs3UR_gVD4MueSi3aP8/edit?usp=sharing) &nbsp; [Lecture Videos](https://williams.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22a4b93f3e-8524-4990-a468-b10e01124816%22) &nbsp; [Jim'sWebsite](https://james-bern.github.io)
+### [LabOpenHours](https://docs.google.com/spreadsheets/d/1eejCFBBIMhVm1kZvwK9jKQNPRs3UR_gVD4MueSi3aP8/edit?usp=sharing) &nbsp; [LectureVideos](https://williams.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22a4b93f3e-8524-4990-a468-b10e01124816%22) &nbsp; [Jim'sWebsite](https://james-bern.github.io)
 
 ## Announcements
 * The first day of class is Wednesday, Feb 5. 🙂👍
