@@ -53,7 +53,7 @@
 
 ## Inclusivity
 * I want this course to be accessible to all students, regardless of prior experience. My lectures will intentionally review concepts like high school geometry and trig.
-* It want all students in the course to feel welcome and comfortable sharing and asking questions. I like answering questions.
+* I want all students in the course to feel welcome and comfortable sharing and asking questions. I like answering questions.
 
 ## Physical and Mental Health
 * It is much more important to me that you are healthy than that you do all the homework. 
