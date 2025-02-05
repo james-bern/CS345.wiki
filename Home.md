@@ -40,13 +40,16 @@
 * 🌞📚 No Class
 * ☃️ Guest Lecture (Prof G)
 
+
 ## What to Expect
 * Your **final grade** is 100% Homework.
     * Some homeworks have "levels," typically A- (90), A (95), A+ (100).
-        * You must finish the A- part before attempting the A, and finish the A part before attempting the A+.
-        * A perfect submission of the A-level assignment gets 95 points; an imperfect submission may get fewer.
-    * We will go over your homework together in lab.
+        * You must finish the A- level before attempting the A level, and finish the A level before attempting the A+ level.
+        * A perfect submission gets full points for its level.
+        * An imperfect submission may get fewer than full points for its level.
     * You can resubmit any homework for full points back.
+    * We will go over your homework together in lab.
+
 
 ## Reading List
 * [FUNdaMENTALs of Design](https://pergatory.mit.edu/resources/fundamentals.html)
