@@ -5,7 +5,7 @@
 
 ## Announcements
 <!-- * The first day of class was Wednesday, Feb 5. 🙂👍 -->
-* HW00 is due in lab on Tuesday.
+* HW00 is due in lab on Tuesday. 🙂👍
 
 ## Calendar
 * **Homework** is released and due at the start of your Tuesday lab section.
