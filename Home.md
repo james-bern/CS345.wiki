@@ -19,7 +19,7 @@
 |Week| Homework|🧙👩‍🔬 Tuesday|👨‍🏫 Thursday|
 |:--:|:--|--:|--:| 
 |0|[DXF and STL](HW00)|||
-|1|[callipers, dimensioned drawings, LAYOUT, OpenSCAD, Conversation, basic 3D-printing (pyramid/house, plastic puzzle pieces, names, jig, castle)](HW01)|Feb  11|13|
+|1|[Calipers and Conversation](HW01)|Feb  11|13|
 |2|[screwdriver, pliers, screws, nuts, 3D-printing with supports, basic assembly, basic procedular generation (boxes, Lithophane, pantograph)](HW02)|18|20|
 |3|[Solidworks (sketches--dimensions, relations, assembly--relations) (more boxes)](HW03)|25|27|
 |4|[breadboard, protoboard, through-hole soldering, basic KiCad (LED circuit, LED circuit board)](HW04)|Mar 4|6|
