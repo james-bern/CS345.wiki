@@ -21,7 +21,7 @@
 |0|[DXF and STL](HW00)|||
 |1|[Calipers and Conversation](HW01)|Feb  11|13|
 |2|[Screws and Nuts](HW02)|18|20|
-|3|[Solidworks (sketches--dimensions, relations, assembly--relations) (more boxes)](HW03)|25|27|
+|3|[SolidWorks](HW03)|25|27|
 |4|[breadboard, protoboard, through-hole soldering, basic KiCad (LED circuit, LED circuit board)](HW04)|Mar 4|6|
 |5|[Arduino, sensors, actuators (robotic desktop pet))](HW05)|11|13|
 |6|[](HW06)|18|20☃️|
