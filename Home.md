@@ -22,7 +22,7 @@
 |1|[Calipers and Conversation](HW01)|Feb  11|13|
 |2|[Screws and Nuts](HW02)|18|20|
 |3|[SolidWorks](HW03)|25|27|
-|4|[Electronics](HW04)|Mar 4|6|
+|4|[Breadboard, Protoboard, KiCad](HW04)|Mar 4|6|
 |5|[Arduino, sensors, actuators (robotic desktop pet))](HW05)|11|13|
 |6|[](HW06)|18|20☃️|
 |7||🌞|🌞|
