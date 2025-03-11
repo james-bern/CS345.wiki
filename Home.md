@@ -23,7 +23,7 @@
 |2|[Screws and Nuts](HW02)|18|20|
 |3|[SolidWorks](HW03)|25|27|
 |4|[Breadboard, Protoboard, KiCad](HW04)|Mar 4|6|
-|5|[Arduino, sensors, actuators (robotic desktop pet))](HW05)|11|13|
+|5|[Arduino](HW05)|11|13|
 |6|[](HW06)|18|20☃️|
 |7||🌞|🌞|
 |8|[bearings, tapping, advanced Conversation (lazy susan, fidget spinner part 1)](HW08)|🌞|Apr 3|
