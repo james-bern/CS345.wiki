@@ -25,7 +25,7 @@
 |3|[SolidWorks](HW03)|25|27|
 |4|[Breadboard, Protoboard, KiCad](HW04)|Mar 4|6|
 |5|[Arduino](HW05)|11|13|
-|6|[](HW06)|18|20☃️|
+|6|[](HW06)|18|20 ☃️|
 |7||🌞|🌞|
 |8|[bearings, tapping, advanced Conversation (lazy susan, fidget spinner part 1)](HW08)|🌞|🌞|
 |9|[reamer, arbor press, FK, IK (fidget spinner part 2, robot arm)](HW09)|Apr 8|10|
