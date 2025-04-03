@@ -27,8 +27,8 @@
 |5|[Arduino](HW05)|11|13|
 |6|[](HW06)|18|20☃️|
 |7||🌞|🌞|
-|8|[bearings, tapping, advanced Conversation (lazy susan, fidget spinner part 1)](HW08)|🌞|Apr 3|
-|9|[reamer, arbor press, FK, IK (fidget spinner part 2, robot arm)](HW09)|8|10|
+|8|[bearings, tapping, advanced Conversation (lazy susan, fidget spinner part 1)](HW08)|🌞|🌞|
+|9|[reamer, arbor press, FK, IK (fidget spinner part 2, robot arm)](HW09)|Apr 8|10|
 |10|[](HW10)|15|17|
 |11|[last homework](HW11)|22|25|
 |12|[](HW12)|29|May 1|
