@@ -28,7 +28,7 @@
 |6|[](HW06)|18|20 ☃️|
 |7||🌞|🌞|
 |8|[control (in-class activity) <!--bearings, tapping, advanced Conversation (lazy susan, fidget spinner part 1)-->](HW08)|🌞|🌞|
-|9|[advanced conversation, flexures<!--reamer, arbor press, FK, IK (fidget spinner part 2, robot arm)-->](HW09)|Apr 8|10|
+|9|[bearings and flexures<!--reamer, arbor press, FK, IK (fidget spinner part 2, robot arm)-->](HW09)|Apr 8|10|
 |10|[](HW10)|15|17|
 |11|[last homework](HW11)|22|25|
 |12|[](HW12)|29|May 1|
