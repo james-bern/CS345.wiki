@@ -1,6 +1,9 @@
 ## Pre Activity Survey
 Before you continue, fill out [this form](https://forms.gle/rxm3ex92koGQVT6w6) through section 4. You will fill out the remaining sections after completing the two tasks. (Leave the form open to save your progress since you aren't signed in).
 
+# New Features!
+Get a description of the new tools from Michael and learn what group you are in before progressing.
+
 ## Task 1
 You will be assigned to one of two groups. Everyone will perform this task twice. One group will perform it without the AutoOrigin feature first and then with it second. The other group will perform it with the AutoOrigin feature first and then without it second.
 
