@@ -24,14 +24,14 @@
 |2|[Screws and Nuts](HW02)|18|20|
 |3|[SolidWorks](HW03)|25|27|
 |4|[Breadboard, Protoboard, KiCad](HW04)|Mar 4|6|
-|5|[Arduino](HW05)|11|13|
+|5|[arduino (desk pet)](HW05)|11|13|
 |6|[](HW06)|18|20 ☃️|
 |7||🌞|🌞|
 |8|[control (in-class activity) <!--bearings, tapping, advanced Conversation (lazy susan, fidget spinner part 1)-->](HW08)|🌞|🌞|
-|9|[bearings and flexures<!--reamer, arbor press, FK, IK (fidget spinner part 2, robot arm)-->](HW09)|Apr 8|10|
-|10|[fun with magnets & FK / IK](HW10)|15|17|
-|11|[](HW11)|22|25|
-|12|[](HW12)|29|May 1|
+|9|[<!--reamer, arbor press, FK, IK (fidget spinner part 2, robot arm)-->](HW09)|Apr 8|10|
+|10|[](HW10)|15|17|
+|11|[bearings and flexures](HW11)|22|25|
+|12|[fun with magnets & FK / IK](HW12)|29|May 1|
 |13|[arm!](HW13)|6|8|
 |14|[](HW14)|13|15|
 
