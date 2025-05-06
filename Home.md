@@ -32,7 +32,7 @@
 |10|[](HW10)|15|17|
 |11|[bearings and flexures](HW11)|22|25|
 |12|[fun with magnets & FK / IK](HW12)|29|May 1|
-|13|[arm!](HW13)|6|8|
+|13|[robot arm!](HW13)|6|8|
 |14|[](HW14)|13|15|
 
 * 👨‍🏫 Lecture
